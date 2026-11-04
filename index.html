@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>rree (Muaz) • Official Artist Page</title>
+<title>rree (Muaz Erşahin) • Official Artist Page</title>
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#070404">
-<meta name="description" content="rree (Muaz) - Türk drill ve trap sahnesinin sesi. Resmi parçalar, biyografi ve bağlantılar.">
+<meta name="description" content="rree (Muaz Erşahin) - Türk drill ve trap sahnesinin sesi. Resmi parçalar, biyografi ve bağlantılar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- Spotify-like Clean Modern Geometric Typography -->
@@ -998,12 +998,12 @@ h1 {
   100% { transform: scale(2.2); opacity: 0; }
 }
 
-/* --- TAB 2: HAKKIMDA (ONLY "siz sevmeyin diye varım.") --- */
+/* --- TAB 2: HAKKIMDA (Muaz Erşahin & İletişim) --- */
 .about-box {
-  background: linear-gradient(135deg, rgba(28, 16, 15, 0.9), rgba(14, 8, 8, 0.9));
+  background: linear-gradient(135deg, rgba(28, 16, 15, 0.92), rgba(14, 8, 8, 0.92));
   border: 1.5px solid rgba(var(--er2), 0.35);
   border-radius: 20px;
-  padding: 30px 20px;
+  padding: 24px 18px 20px;
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -1021,23 +1021,171 @@ h1 {
 }
 .about-quote {
   font-family: var(--font-spotify);
-  font-size: 1.28rem;
+  font-size: 1.22rem;
   font-weight: 800;
   letter-spacing: -0.01em;
   line-height: 1.45;
   color: #ffffff;
   text-shadow: 0 2px 14px rgba(var(--er), 0.4);
 }
+.about-divider {
+  width: 44px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(var(--er2), 0.75), transparent);
+  margin: 16px auto 14px;
+  border-radius: 2px;
+}
+.about-profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  align-items: center;
+  width: 100%;
+}
+.about-label {
+  font-size: 0.67rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 3px;
+  display: block;
+}
+.about-name-tag {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.about-name-val {
+  font-size: 1.28rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(180deg, #ffffff 30%, var(--primary-light) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(var(--er2), 0.3);
+}
+.about-contact-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.about-email-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(var(--er2), 0.3);
+  background: rgba(var(--er), 0.1);
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.22s ease;
+  position: relative;
+  overflow: hidden;
+}
+.about-email-card:hover {
+  background: rgba(var(--er), 0.22);
+  border-color: var(--primary-light);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(var(--er), 0.3);
+}
+.about-email-card .email-left {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-align: left;
+  min-width: 0;
+}
+.email-icon-box {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: grid;
+  place-items: center;
+  color: var(--primary-light);
+  flex-shrink: 0;
+}
+.email-icon-box svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+}
+.email-text-wrap {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.email-title {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.email-address {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.email-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.email-copy-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--text-muted);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+.email-copy-btn:hover {
+  background: var(--primary-light);
+  border-color: var(--primary-light);
+  color: #060404;
+  transform: scale(1.08);
+}
+.email-copy-btn svg {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+}
 .about-author-sub {
-  margin-top: 14px;
+  margin-top: 4px;
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--gold);
+}
+.status-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 8px var(--gold);
+  display: inline-block;
 }
 
 /* --- TAB 3: BAĞLANTILAR & SOSYAL --- */
@@ -1377,11 +1525,45 @@ h1 {
         </div>
       </div>
 
-      <!-- TAB 2: HAKKIMDA (Sadece "siz sevmeyin diye varım.") -->
+      <!-- TAB 2: HAKKIMDA (Muaz Erşahin & E-posta) -->
       <div class="tab-pane" id="pane-about">
         <div class="about-box">
           <div class="about-quote">"siz sevmeyin diye varım."</div>
-          <div class="about-author-sub">RREE (MUAZ) • OFFICIAL ARTIST</div>
+
+          <div class="about-divider"></div>
+
+          <div class="about-profile-info">
+            <div class="about-name-tag">
+              <span class="about-label">SANATÇI</span>
+              <div class="about-name-val">Muaz Erşahin</div>
+            </div>
+
+            <!-- Email Card with Copy & Mailto -->
+            <div class="about-contact-group">
+              <span class="about-label">RESMİ İLETİŞİM & MENAJERLİK</span>
+              <a class="about-email-card" href="mailto:muaz.ersahin@icloud.com" id="about-email-link" title="E-posta Gönder (muaz.ersahin@icloud.com)">
+                <div class="email-left">
+                  <div class="email-icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  </div>
+                  <div class="email-text-wrap">
+                    <span class="email-title">E-posta</span>
+                    <span class="email-address">muaz.ersahin@icloud.com</span>
+                  </div>
+                </div>
+                <div class="email-actions">
+                  <button class="email-copy-btn" id="email-copy-btn" type="button" aria-label="E-postayı Kopyala" title="E-postayı Kopyala">
+                    <svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  </button>
+                </div>
+              </a>
+            </div>
+
+            <div class="about-author-sub">
+              <span class="status-live-dot"></span>
+              RREE • OFFICIAL ARTIST
+            </div>
+          </div>
         </div>
       </div>
 
@@ -1430,15 +1612,29 @@ h1 {
             <svg class="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
 
+          <!-- Email / İletişim -->
+          <a class="social-card booking-card" href="mailto:muaz.ersahin@icloud.com" title="E-posta Gönder (muaz.ersahin@icloud.com)">
+            <div class="left-group">
+              <div class="social-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div>E-posta & İletişim</div>
+                <span class="handle">muaz.ersahin@icloud.com</span>
+              </div>
+            </div>
+            <svg class="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
           <!-- Booking & Contact -->
-          <a class="social-card booking-card" href="https://www.instagram.com/muazrshn" target="_blank" rel="noopener">
+          <a class="social-card" href="https://www.instagram.com/muazrshn" target="_blank" rel="noopener">
             <div class="left-group">
               <div class="social-icon-box">
                 <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
               </div>
               <div>
                 <div>Menajerlik & Konser</div>
-                <span class="handle">Doğrudan İletişim</span>
+                <span class="handle">Doğrudan İletişim (@muazrshn)</span>
               </div>
             </div>
             <svg class="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -1466,7 +1662,7 @@ h1 {
           <svg style="width:11px;height:11px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 1l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
           OFFICIAL ARTIST PAGE
         </div>
-        <span>© 2026 rree (Muaz) • Tüm Hakları Saklıdır</span>
+        <span>© 2026 rree (Muaz Erşahin) • Tüm Hakları Saklıdır</span>
       </div>
     </section>
   </div>
@@ -1949,6 +2145,26 @@ function showToast(msg) {
   setTimeout(function() {
     t.classList.remove('show');
   }, 2200);
+}
+
+// Email Copy Button Handler
+var emailCopyBtn = document.getElementById('email-copy-btn');
+if (emailCopyBtn) {
+  emailCopyBtn.addEventListener('click', function(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    playTactileClick();
+    var email = 'muaz.ersahin@icloud.com';
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(email).then(function() {
+        showToast('E-posta kopyalandı! ✉️');
+      }).catch(function() {
+        showToast('E-posta: ' + email);
+      });
+    } else {
+      showToast('E-posta: ' + email);
+    }
+  });
 }
 
 // Initial Scale Setup

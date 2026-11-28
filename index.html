@@ -3,2175 +3,1184 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>rree (Muaz Erşahin) • Official Artist Page</title>
+<title>rree — Muaz Erşahin | Türk Drill &amp; Trap</title>
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#070404">
-<meta name="description" content="rree (Muaz Erşahin) - Türk drill ve trap sahnesinin sesi. Resmi parçalar, biyografi ve bağlantılar.">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
+<meta name="theme-color" content="#0B0B0C">
+<meta name="description" content="rree (Muaz Erşahin) resmi sanatçı sayfası. Türkçe drill ve trap, Spotify'da yayınlanan tekliler, ön izlemeler ve iletişim.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="rree — Muaz Erşahin">
+<meta property="og:description" content="Türkçe drill ve trap. Tekliler, ön izlemeler ve iletişim.">
+<meta property="og:url" content="https://rree.site/">
+<meta property="og:image" content="https://rree.site/assets/rree.jpg">
+<meta property="og:image:alt" content="rree — Muaz Erşahin, stüdyoda mikrofonla">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0B0C'/%3E%3Ctext x='30' y='47' font-family='Arial Black,Arial,sans-serif' font-size='42' font-weight='900' text-anchor='middle' fill='%23FFFFFF'%3Er%3C/text%3E%3Ccircle cx='50' cy='44' r='5' fill='%23C6F432'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- Spotify-like Clean Modern Geometric Typography -->
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
 <style>
-:root {
-  color-scheme: dark;
-  --bg: #060404;
-  --bg-card: rgba(16, 11, 10, 0.82);
-  --card-border: rgba(255, 175, 90, 0.2);
-  --card-border-top: rgba(255, 255, 255, 0.22);
-  --er: 228, 92, 38;
-  --er2: 255, 175, 80;
-  --primary: rgb(var(--er));
-  --primary-light: rgb(var(--er2));
-  --gold: #f59e0b;
-  --gold-glow: rgba(245, 158, 11, 0.4);
-  --g: 1;
-  --text: #fdf8f5;
-  --text-muted: #a69189;
-  --spotify: #1ed760;
-  --spotify-hover: #22e368;
-  --spotify-glow: rgba(30, 215, 96, 0.35);
-  --font-spotify: "Plus Jakarta Sans", "CircularSp", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-main: var(--font-spotify);
-  --font-display: var(--font-spotify);
-  --font-serif: var(--font-spotify);
-  --card-scale: 0.88;
-  box-sizing: border-box;
+:root{
+  --bg:#0B0B0C;
+  --fg:#FFFFFF;
+  --accent:#C6F432;
+  --muted:rgba(255,255,255,.66);
+  --muted-2:rgba(255,255,255,.58);
+  --line:rgba(255,255,255,.12);
+  --line-2:rgba(255,255,255,.24);
+  --accent-08:rgba(198,244,50,.08);
+  --accent-16:rgba(198,244,50,.16);
+  --accent-32:rgba(198,244,50,.32);
+  --display:"Anton",Impact,"Arial Narrow",sans-serif;
+  --sans:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --w:1180px;
+  --pad:clamp(20px,4vw,48px);
+  --ease:cubic-bezier(.16,1,.3,1);
+  color-scheme:dark;
 }
 
-*, *::before, *::after {
-  box-sizing: inherit;
-  margin: 0;
-  padding: 0;
-  -webkit-tap-highlight-color: transparent;
+*,*::before,*::after{box-sizing:border-box}
+html{
+  background:var(--bg);
+  scroll-behavior:smooth;
+  scroll-padding-top:96px;
+  -webkit-text-size-adjust:100%;
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.55;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+/* one static field: film grain + a single lime glow, nothing animating */
+body::before{
+  content:"";
+  position:fixed;inset:0;z-index:3;pointer-events:none;
+  opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-html, body {
-  width: 100%;
-  min-height: 100%;
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--font-main);
-  overflow-x: hidden;
-  position: relative;
-  user-select: none;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* ---------- glass background field ---------- */
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;contain:strict;box-shadow:inset 0 0 26vmax 4vmax rgba(11,11,12,.32)}
+.bg > span:not(.bokeh){position:absolute;display:block;border-radius:50%;will-change:transform}
+.bg .g1{
+  width:58vmax;height:58vmax;left:-20vmax;top:-26vmax;
+  background:radial-gradient(circle,rgba(198,244,50,.20) 0%,rgba(198,244,50,.05) 40%,transparent 62%);
+  animation:drift1 28s ease-in-out infinite alternate;
+}
+.bg .g2{
+  width:52vmax;height:52vmax;right:-24vmax;top:-14vmax;
+  background:radial-gradient(circle,rgba(255,255,255,.10) 0%,rgba(255,255,255,.025) 45%,transparent 66%);
+  animation:drift2 36s ease-in-out infinite alternate;
+}
+.bg .g3{
+  width:76vmax;height:76vmax;left:12%;bottom:-52vmax;
+  background:radial-gradient(circle,rgba(198,244,50,.16) 0%,rgba(198,244,50,.04) 46%,transparent 68%);
+  animation:drift3 44s ease-in-out infinite alternate;
+}
+.bg .g4{
+  width:40vmax;height:40vmax;right:6%;bottom:-18vmax;
+  background:radial-gradient(circle,rgba(255,255,255,.09) 0%,transparent 64%);
+  animation:drift2 50s ease-in-out infinite alternate-reverse;
+}
+/* refracted light beams across the pane */
+.bg .beam{
+  width:130vmax;height:26vmax;border-radius:50%;
+  background:radial-gradient(50% 50% at 50% 50%,rgba(255,255,255,.16) 0%,rgba(198,244,50,.10) 44%,transparent 72%);
+  animation:beamDrift 34s ease-in-out infinite alternate;
+}
+.bg .b1{left:-30vmax;top:12vh;transform:rotate(-18deg)}
+.bg .b2{right:-36vmax;bottom:6vh;transform:rotate(-14deg);background:radial-gradient(50% 50% at 50% 50%,rgba(255,255,255,.12) 0%,rgba(198,244,50,.07) 46%,transparent 74%)}
+@keyframes beamDrift{
+  0%{opacity:.7}
+  100%{opacity:1;translate:3vmax 2vmax}
+}
+/* the artist, seen through frosted glass */
+.bg-photo{
+  position:absolute;right:-16vmax;top:-16vmax;
+  width:76vmax;height:76vmax;
+  background:url("assets/rree.jpg") center 32% / cover no-repeat;
+  filter:blur(90px) grayscale(1) brightness(.85);
+  opacity:.36;
+  mix-blend-mode:screen;
+  transform:scale(1.08);
+  animation:photoBreath 46s ease-in-out infinite alternate;
+}
+@keyframes photoBreath{
+  0%{transform:scale(1.06) translate3d(0,0,0)}
+  100%{transform:scale(1.15) translate3d(-2vmax,2vmax,0)}
+}
+/* etched glass grid */
+.bg::before{
+  content:"";position:absolute;inset:-12%;
+  background-image:
+    linear-gradient(to right,rgba(255,255,255,.055) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(255,255,255,.055) 1px,transparent 1px);
+  background-size:112px 112px;
+  -webkit-mask-image:radial-gradient(ellipse 78% 58% at 50% 30%,#000 0%,transparent 68%);
+  mask-image:radial-gradient(ellipse 78% 58% at 50% 30%,#000 0%,transparent 68%);
+  opacity:.30;
+}
+/* slow diagonal light sweeping across the pane */
+.bg::after{
+  content:"";position:absolute;inset:-40% -15%;
+  background:linear-gradient(112deg,transparent 32%,rgba(255,255,255,.055) 45%,rgba(198,244,50,.06) 51%,transparent 62%);
+  mix-blend-mode:screen;
+  animation:sheen 30s ease-in-out infinite alternate;
+}
+@keyframes sheen{0%{transform:translate3d(-7%,-4%,0)}100%{transform:translate3d(7%,5%,0)}}
+/* dust behind the glass */
+.bokeh{position:absolute;inset:0;overflow:hidden}
+.bokeh i{
+  position:absolute;left:var(--x);bottom:-8%;display:block;
+  width:var(--s);height:var(--s);border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.65),rgba(255,255,255,0) 70%);
+  filter:blur(1.5px);opacity:0;
+  animation:rise var(--d) linear infinite;
+  animation-delay:var(--dl);
+}
+.bokeh i:nth-child(3n+2){background:radial-gradient(circle,rgba(198,244,50,.7),rgba(198,244,50,0) 70%)}
+@keyframes rise{
+  0%{transform:translate3d(0,0,0);opacity:0}
+  12%{opacity:.34}
+  85%{opacity:.22}
+  100%{transform:translate3d(34px,-120vh,0);opacity:0}
+}
+@keyframes drift1{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(14vmax,10vmax,0) scale(1.12)}}
+@keyframes drift2{0%{transform:translate3d(0,0,0) scale(1.05)}100%{transform:translate3d(-16vmax,9vmax,0) scale(.94)}}
+@keyframes drift3{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-12vmax,-12vmax,0) scale(1.08)}}
+
+/* ---------- real glass ---------- */
+.glass{
+  position:relative;
+  background:
+    linear-gradient(158deg,rgba(255,255,255,.085) 0%,rgba(255,255,255,.022) 44%,rgba(198,244,50,.04) 100%);
+  -webkit-backdrop-filter:blur(22px) saturate(175%);
+  backdrop-filter:blur(22px) saturate(175%);
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.30),
+    inset 0 -1px 0 rgba(255,255,255,.06),
+    inset 0 14px 28px -18px rgba(255,255,255,.45),
+    0 22px 44px rgba(0,0,0,.55);
+  overflow:hidden;
+}
+.glass::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.18),transparent 62%);
+  opacity:.85;
+}
+.glass > *{position:relative;z-index:1}
+
+/* scroll progress */
+.scroll-progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:130;pointer-events:none}
+.scroll-progress span{
+  display:block;height:100%;width:0;background:var(--accent);
+  box-shadow:0 0 14px rgba(198,244,50,.65);
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+::selection{background:var(--accent);color:#0B0B0C}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.wrap{width:min(var(--w),100% - (var(--pad) * 2));margin-inline:auto}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* small text stays legible over the lit background */
+.sec-note,.track-meta,.spec dt,.about-facts dt,.footer-meta,.tracks-foot,.contact-label,.link-handle,.hero-name{
+  text-shadow:0 1px 2px rgba(0,0,0,.45);
 }
 
-::selection {
-  background: rgba(var(--er), 0.5);
-  color: #fff;
+.skip-link{
+  position:absolute;left:calc(50% - 80px);top:-64px;z-index:200;
+  padding:12px 20px;background:var(--accent);color:#0B0B0C;
+  font-weight:600;font-size:.85rem;text-decoration:none;border-radius:0 0 4px 4px;
+  transition:top .2s var(--ease);
+}
+.skip-link:focus{top:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  padding:10px 0;
+  background:transparent;border:0;box-shadow:none;
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  height:58px;padding:6px 6px 6px 22px;border-radius:999px;
+}
+.brand{
+  display:inline-flex;align-items:baseline;gap:2px;padding:10px 0;
+  font-family:var(--display);font-size:1.5rem;line-height:1;
+  letter-spacing:.01em;text-decoration:none;color:var(--fg);
+}
+.brand i{font-style:normal;color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:clamp(18px,2.4vw,32px)}
+.nav-links a{
+  font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);text-decoration:none;position:relative;padding:4px 0;
+  transition:color .2s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;
+  background:var(--accent);transition:right .3s var(--ease);
+}
+.nav-links a:hover{color:var(--fg)}
+.nav-links a:hover::after{right:0}
+.nav-actions{display:flex;align-items:center;gap:10px}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:46px;padding:0 22px;border-radius:999px;border:1px solid transparent;
+  font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  text-decoration:none;cursor:pointer;white-space:nowrap;
+  transition:transform .2s var(--ease),background-color .2s,border-color .2s,color .2s,box-shadow .2s;
+}
+.btn svg{width:15px;height:15px;fill:currentColor;flex-shrink:0}
+.btn-primary{
+  background:var(--accent);color:#0B0B0C;
+  box-shadow:0 8px 22px rgba(198,244,50,.22),inset 0 1px 0 rgba(255,255,255,.45);
+}
+.btn-primary:hover{background:#D2FF4E;transform:translateY(-1px);box-shadow:0 12px 26px rgba(198,244,50,.3),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-primary:active{transform:translateY(0) scale(.99)}
+.btn-ghost{
+  color:var(--fg);background:rgba(255,255,255,.06);
+  border-color:rgba(255,255,255,.18);
+  -webkit-backdrop-filter:blur(12px) saturate(150%);
+  backdrop-filter:blur(12px) saturate(150%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.2);
+}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);background:rgba(255,255,255,.09)}
+.btn-small{min-height:44px;padding:0 16px;font-size:.72rem}
+
+/* ---------- hero ---------- */
+.hero{position:relative;z-index:1;padding:clamp(36px,5vw,64px) 0 0}
+.hero-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:clamp(24px,5vw,64px);
+  align-items:end;
+}
+.hero-label{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);
+}
+.hero-label::before{content:"";width:6px;height:6px;background:var(--accent);border-radius:50%}
+.hero h1{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(5.6rem,21vw,19rem);
+  line-height:.78;letter-spacing:-.012em;text-transform:lowercase;
+  margin:.08em 0 0 -.02em;
+}
+.hero h1 i{font-style:normal;color:var(--accent);display:inline-block}
+.hero-photo{margin:0;justify-self:end}
+.hero-photo img{
+  display:block;width:auto;height:clamp(230px,27vw,330px);
+  border:1px solid rgba(255,255,255,.18);border-radius:16px;
+  filter:brightness(1.06) contrast(1.04);
+  box-shadow:0 26px 50px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.25);
+}
+.hero-copy-block{margin-top:clamp(20px,3vw,32px);max-width:52ch}
+.hero-name{
+  margin:0;font-size:.82rem;font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+}
+.hero-copy{
+  margin:12px 0 0;max-width:44ch;
+  font-size:clamp(1rem,1.15vw,1.12rem);line-height:1.6;color:rgba(255,255,255,.78);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+
+/* spec bar */
+.spec{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  margin:clamp(40px,6vw,72px) 0 0;
+  border-radius:16px;padding:4px 0;
+}
+.spec > div{padding:18px 28px;border-right:1px solid rgba(255,255,255,.09)}
+.spec > div:last-child{border-right:0}
+.spec dt{
+  font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--muted-2);margin:0 0 6px;
+}
+.spec dd{margin:0;font-size:.94rem;color:var(--fg);text-decoration:none}
+.spec a{
+  display:inline-block;padding:12px 0;margin:-12px 0;
+  text-decoration:underline;text-decoration-thickness:1px;
+  text-underline-offset:4px;text-decoration-color:var(--line-2);
+  transition:color .2s,text-decoration-color .2s;
+}
+.spec a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+
+/* ---------- sections ---------- */
+.section{position:relative;z-index:1;padding:clamp(72px,10vw,128px) 0;border-top:1px solid rgba(255,255,255,.07)}
+.sec-head{
+  display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;
+  margin-bottom:clamp(28px,4vw,48px);
+}
+.sec-num{
+  font-size:.72rem;font-weight:600;letter-spacing:.16em;color:var(--accent);
+  font-variant-numeric:tabular-nums;
+}
+.sec-title{
+  margin:0;font-size:clamp(1.7rem,3.4vw,2.6rem);font-weight:600;
+  letter-spacing:-.025em;line-height:1.1;
+}
+.sec-note{
+  margin-left:auto;font-size:.68rem;font-weight:500;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--muted-2);
 }
 
-/* Background Layers - Optimized for maximum FPS */
-canvas#bg {
-  position: fixed;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-  z-index: 0;
-  pointer-events: none;
-  contain: strict;
-  transform: translate3d(0, 0, 0);
+/* ---------- tracks ---------- */
+.tracks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.track{
+  position:relative;overflow:hidden;
+  display:grid;grid-template-columns:2.4ch 64px minmax(0,1fr) auto auto;
+  align-items:center;gap:clamp(12px,2.2vw,24px);
+  padding:14px 18px;border:1px solid rgba(255,255,255,.13);border-radius:16px;
+  background:linear-gradient(158deg,rgba(255,255,255,.07) 0%,rgba(255,255,255,.018) 46%,rgba(198,244,50,.035) 100%);
+  -webkit-backdrop-filter:blur(16px) saturate(160%);
+  backdrop-filter:blur(16px) saturate(160%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.20),0 16px 34px rgba(0,0,0,.42);
+  transition:border-color .25s,transform .25s var(--ease),box-shadow .25s;
+}
+.track:hover{
+  border-color:var(--accent-32);transform:translateY(-2px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 24px 44px rgba(0,0,0,.55),0 0 30px rgba(198,244,50,.10);
+}
+.track-idx{font-size:.72rem;color:var(--muted-2);font-variant-numeric:tabular-nums}
+.track-art{
+  width:64px;height:64px;object-fit:cover;border-radius:10px;
+  border:1px solid var(--line);background:#121214;
+  transition:transform .45s var(--ease),border-color .3s;
+}
+.track:hover .track-art{transform:scale(1.05);border-color:rgba(255,255,255,.28)}
+.track-title{
+  margin:0;font-size:clamp(1.1rem,2.1vw,1.7rem);font-weight:600;letter-spacing:-.015em;
+  line-height:1.2;transition:color .2s;
+}
+.track:hover .track-title{color:var(--accent)}
+.track-meta{margin-top:5px;font-size:.78rem;color:var(--muted);letter-spacing:.01em}
+.track-progress{
+  height:2px;background:rgba(255,255,255,.09);margin-top:14px;overflow:hidden;
+  opacity:0;transition:opacity .25s;
+}
+.track.is-playing .track-progress{opacity:1}
+.track-progress span{
+  display:block;height:100%;width:100%;background:var(--accent);
+  transform:scaleX(0);transform-origin:0 50%;
+}
+.play-btn{
+  width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line-2);background:transparent;
+  display:grid;place-items:center;cursor:pointer;
+  transition:border-color .2s,color .2s,background-color .2s,transform .2s var(--ease);
+}
+.play-btn svg{width:16px;height:16px;fill:currentColor}
+.play-btn .icon-pause{display:none}
+.track.is-playing .play-btn .icon-play{display:none}
+.track.is-playing .play-btn .icon-pause{display:block}
+.track.is-playing .play-btn{background:var(--accent);border-color:var(--accent);color:#0B0B0C}
+.play-btn:hover{border-color:var(--accent);color:var(--accent);transform:scale(1.04)}
+.track.is-playing .play-btn:hover{background:#D2FF4E;color:#0B0B0C}
+.track-open{
+  width:40px;height:40px;display:grid;place-items:center;
+  border:1px solid transparent;color:var(--muted-2);
+  transition:color .2s,border-color .2s,transform .2s var(--ease);
+}
+.track-open svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.track-open:hover{color:var(--accent);border-color:var(--line);transform:translateY(-1px)}
+.tracks-foot{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  margin-top:22px;font-size:.78rem;color:var(--muted-2);
+}
+.tracks-foot a{
+  display:inline-flex;align-items:center;gap:8px;min-height:44px;
+  font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.72rem;
+  color:var(--fg);text-decoration:underline;text-decoration-thickness:1px;
+  text-underline-offset:5px;text-decoration-color:var(--line-2);
+  transition:color .2s,text-decoration-color .2s;
+}
+.tracks-foot a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+
+/* ---------- about ---------- */
+.about-grid{
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  grid-template-areas:"quote body" "facts body";
+  gap:0 clamp(32px,6vw,88px);align-items:start;
+}
+.quote{
+  grid-area:quote;
+  margin:0;font-size:clamp(1.95rem,4.3vw,3.6rem);font-weight:600;
+  line-height:1.06;letter-spacing:-.03em;text-wrap:balance;
+}
+.quote i{font-style:normal;color:var(--accent)}
+.quote-mark{font-family:var(--display);color:var(--accent);line-height:0;font-size:.7em;vertical-align:.1em}
+.about-body{grid-area:body}
+.about-body p{margin:0;font-size:1rem;line-height:1.68;color:rgba(255,255,255,.74);max-width:46ch}
+.about-body p strong{color:var(--fg);font-weight:600}
+.about-facts{
+  grid-area:facts;margin:36px 0 0;padding:2px 22px;border-radius:16px;
+  display:grid;grid-template-columns:1fr 1fr;gap:0 24px;
+}
+.about-facts div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.09)}
+.about-facts div:nth-last-child(-n+2){border-bottom:0}
+.about-facts dt{font-size:.64rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2)}
+.about-facts dd{margin:5px 0 0;font-size:.92rem}
+.contact{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  margin-top:24px;padding:16px 20px;border-radius:16px;
+}
+.contact-label{
+  display:block;font-size:.64rem;font-weight:600;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--muted-2);margin-bottom:6px;
+}
+.contact a{
+  display:inline-flex;align-items:center;min-height:44px;
+  font-size:1.02rem;font-weight:500;text-decoration:underline;
+  text-decoration-thickness:1px;text-underline-offset:5px;
+  text-decoration-color:var(--line-2);
+  transition:color .2s,text-decoration-color .2s;
+}
+.contact a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+
+/* ---------- links ---------- */
+.links{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.link-card{
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:20px 22px;border:1px solid rgba(255,255,255,.15);border-radius:16px;
+  background:linear-gradient(158deg,rgba(255,255,255,.075) 0%,rgba(255,255,255,.018) 46%,rgba(198,244,50,.04) 100%);
+  -webkit-backdrop-filter:blur(18px) saturate(165%);
+  backdrop-filter:blur(18px) saturate(165%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 16px 34px rgba(0,0,0,.45);
+  text-decoration:none;color:var(--fg);
+  transition:border-color .25s,transform .25s var(--ease),box-shadow .25s;
+}
+.link-card::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(240px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.16),transparent 62%);
+  opacity:.85;
+}
+.link-card > *{position:relative;z-index:1}
+.link-card:hover{
+  border-color:var(--accent-32);transform:translateY(-2px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 24px 44px rgba(0,0,0,.55),0 0 30px rgba(198,244,50,.10);
+}
+.link-left{display:flex;align-items:center;gap:14px;min-width:0}
+.link-icon{
+  width:38px;height:38px;border:1px solid var(--line);border-radius:50%;
+  display:grid;place-items:center;flex-shrink:0;color:var(--fg);
+  transition:border-color .2s,color .2s;
+}
+.link-icon svg{width:17px;height:17px;fill:currentColor}
+.link-icon svg.stroke{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.link-card:hover .link-icon{border-color:var(--accent);color:var(--accent)}
+.link-name{font-size:.98rem;font-weight:600;letter-spacing:-.01em}
+.link-handle{font-size:.78rem;color:var(--muted);margin-top:2px;overflow:hidden;text-overflow:ellipsis}
+.link-arrow{
+  width:17px;height:17px;flex-shrink:0;fill:none;stroke:var(--muted-2);
+  stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
+  transition:transform .2s var(--ease),stroke .2s;
+}
+.link-card:hover .link-arrow{transform:translate(2px,-2px);stroke:var(--accent)}
+
+/* ---------- footer ---------- */
+.site-footer{position:relative;z-index:1;border-top:1px solid rgba(255,255,255,.07);padding:28px 0 40px}
+.footer-inner{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  padding:20px 24px;border-radius:16px;
+}
+.footer-brand{font-family:var(--display);font-size:2rem;line-height:1;letter-spacing:.01em}
+.footer-brand i{font-style:normal;color:var(--accent)}
+.footer-meta{font-size:.76rem;color:var(--muted-2);line-height:1.7}
+.footer-meta span{display:block}
+.footer-actions{display:flex;gap:10px;flex-wrap:wrap}
+.footer-credit{margin-top:16px;display:flex;justify-content:center}
+.footer-credit a{
+  display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 6px;
+  font-size:.7rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--muted-2);text-decoration:none;
+  transition:color .2s;
+}
+.footer-credit a::before{
+  content:"";width:5px;height:5px;border-radius:50%;
+  background:currentColor;opacity:.55;transition:background .2s,opacity .2s;
+}
+.footer-credit a span{color:var(--fg);transition:color .2s}
+.footer-credit a:hover{color:var(--accent)}
+.footer-credit a:hover span{color:var(--accent)}
+.footer-credit a:hover::before{background:var(--accent);opacity:1}
+
+/* ---------- glass player dock ---------- */
+.player-dock{
+  position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);
+  z-index:70;width:min(540px,calc(100% - 32px));
+  display:grid;grid-template-columns:44px minmax(0,1fr) 40px 40px;
+  align-items:center;gap:12px;padding:10px 12px;border-radius:16px;
+  transform:translate(-50%,150%);opacity:0;visibility:hidden;pointer-events:none;
+  transition:transform .55s var(--ease),opacity .35s,visibility 0s .55s;
+}
+.player-dock.is-open{
+  transform:translate(-50%,0);opacity:1;visibility:visible;pointer-events:auto;
+  transition:transform .55s var(--ease),opacity .35s,visibility 0s;
+}
+.dock-art{width:44px;height:44px;object-fit:cover;border-radius:6px;border:1px solid rgba(255,255,255,.18)}
+.dock-title{
+  display:block;font-size:.9rem;font-weight:600;letter-spacing:-.01em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.dock-progress{height:2px;margin-top:9px;background:rgba(255,255,255,.14);overflow:hidden}
+.dock-progress span{
+  display:block;height:100%;width:100%;background:var(--accent);
+  transform:scaleX(0);transform-origin:0 50%;
+}
+.dock-btn{
+  width:40px;height:40px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);
+  display:grid;place-items:center;cursor:pointer;
+  transition:border-color .2s,color .2s,background-color .2s;
+}
+.dock-btn:hover{border-color:var(--accent);color:var(--accent)}
+.dock-btn svg{width:14px;height:14px;fill:currentColor;stroke:none}
+.dock-close svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.player-dock .icon-play{display:none}
+.player-dock.is-paused .icon-play{display:block}
+.player-dock.is-paused .icon-pause{display:none}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:26px;z-index:120;
+  transform:translate(-50%,14px);opacity:0;pointer-events:none;
+  background:var(--accent);color:#0B0B0C;
+  font-size:.84rem;font-weight:600;padding:12px 20px;border-radius:4px;
+  transition:opacity .25s,transform .25s var(--ease);
+}
+.toast.is-visible{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- motion ---------- */
+.js [data-enter]{opacity:0}
+.js [data-reveal]{
+  opacity:0;transform:translateY(16px);
+  transition:opacity .7s var(--ease),transform .7s var(--ease);
+}
+.js [data-reveal].is-in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .bg > span, .bg::after, .bokeh i{animation:none !important}
+  .js [data-enter]{opacity:1}
+  .js [data-reveal]{opacity:1;transform:none;transition:none}
+  *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
 }
 
-.ambient-grid {
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background-image: 
-    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-  background-size: 36px 36px;
-  mask-image: radial-gradient(ellipse at 50% 50%, black 30%, transparent 80%);
-  -webkit-mask-image: radial-gradient(ellipse at 50% 50%, black 30%, transparent 80%);
-  opacity: 0.5;
-  contain: strict;
-}
-
-/* Hardware-accelerated radial glowing auras (Zero blur filter for 120 FPS) */
-.blob {
-  position: fixed;
-  z-index: 1;
-  pointer-events: none;
-  border-radius: 50%;
-  opacity: calc(0.42 * var(--g));
-  transition: opacity 0.5s ease;
-  contain: strict;
-  transform: translate3d(0, 0, 0);
-  will-change: transform;
-}
-.b1 {
-  width: 65vmax;
-  height: 65vmax;
-  left: -20vmax;
-  top: -20vmax;
-  background: radial-gradient(circle, rgba(var(--er), 0.38) 0%, rgba(var(--er), 0.12) 40%, transparent 70%);
-  animation: drift1 26s ease-in-out infinite alternate;
-}
-.b2 {
-  width: 60vmax;
-  height: 60vmax;
-  right: -20vmax;
-  bottom: -20vmax;
-  background: radial-gradient(circle, rgba(var(--er2), 0.32) 0%, rgba(var(--er2), 0.1) 45%, transparent 70%);
-  animation: drift2 30s ease-in-out infinite alternate;
-}
-.b3 {
-  width: 45vmax;
-  height: 45vmax;
-  left: 20%;
-  top: 40%;
-  background: radial-gradient(circle, rgba(245, 158, 11, 0.2) 0%, rgba(245, 158, 11, 0.06) 45%, transparent 70%);
-  animation: drift1 34s ease-in-out infinite alternate-reverse;
-}
-
-@keyframes drift1 {
-  0% { transform: translate3d(0, 0, 0) scale(1); }
-  50% { transform: translate3d(10vmax, 8vmax, 0) scale(1.1); }
-  100% { transform: translate3d(4vmax, 14vmax, 0) scale(0.95); }
-}
-@keyframes drift2 {
-  0% { transform: translate3d(0, 0, 0) scale(1); }
-  50% { transform: translate3d(-12vmax, -8vmax, 0) scale(1.15); }
-  100% { transform: translate3d(-3vmax, -15vmax, 0) scale(0.92); }
-}
-
-.vignette {
-  position: fixed;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  background: radial-gradient(ellipse at center, transparent 35%, rgba(4, 2, 3, 0.95) 100%);
-  contain: strict;
-}
-
-.glow-center {
-  position: fixed;
-  z-index: 2;
-  pointer-events: none;
-  left: 50%;
-  top: 50%;
-  width: 80vmin;
-  height: 80vmin;
-  transform: translate(-50%, -50%);
-  background: radial-gradient(circle, rgba(var(--er), calc(0.18 * var(--g))) 0%, transparent 65%);
-  contain: strict;
-}
-
-/* Splash Entrance Overlay */
-#enter-screen {
-  position: fixed;
-  inset: 0;
-  z-index: 100;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 22px;
-  background: #060404;
-  cursor: pointer;
-  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.8s ease;
-  user-select: none;
-}
-#enter-screen.hide {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-.enter-brand {
-  font-family: var(--font-spotify);
-  font-size: 1.15rem;
-  font-weight: 800;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
-  color: #fff;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.enter-brand span {
-  color: var(--primary-light);
-  text-shadow: 0 0 16px var(--primary-light);
-}
-.enter-ripple-wrap {
-  position: relative;
-  width: 96px;
-  height: 96px;
-  display: grid;
-  place-items: center;
-}
-.enter-ripple-wrap::before, .enter-ripple-wrap::after {
-  content: "";
-  position: absolute;
-  inset: -12px;
-  border-radius: 50%;
-  border: 1.5px solid var(--primary-light);
-  opacity: 0.4;
-  animation: ringPulse 2.2s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
-  transform: translateZ(0);
-}
-.enter-ripple-wrap::after {
-  animation-delay: 1.1s;
-}
-@keyframes ringPulse {
-  0% { transform: scale(0.8); opacity: 0.9; }
-  100% { transform: scale(1.8); opacity: 0; }
-}
-.enter-btn-circle {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, rgba(var(--er2), 0.3), rgba(var(--er), 0.2));
-  border: 2px solid rgba(var(--er2), 0.75);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 0 38px rgba(var(--er), 0.5), inset 0 0 18px rgba(var(--er2), 0.3);
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
-}
-#enter-screen:hover .enter-btn-circle {
-  transform: scale(1.1);
-  box-shadow: 0 0 55px rgba(var(--er), 0.8), inset 0 0 24px rgba(var(--er2), 0.5);
-}
-.enter-btn-circle svg {
-  width: 30px;
-  height: 30px;
-  fill: #fff;
-  margin-left: 3px;
-  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.6));
-}
-.enter-txt {
-  font-family: var(--font-spotify);
-  font-size: 1rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  color: #fff;
-  background: linear-gradient(90deg, #fff, var(--primary-light), #fff);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.enter-hint {
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  letter-spacing: 0.04em;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-/* Floating Audio Control (Top Right) with Expandable Slider Bar */
-.audio-dock {
-  position: fixed;
-  z-index: 50;
-  top: calc(env(safe-area-inset-top, 0px) + 16px);
-  right: 16px;
-  display: flex;
-  align-items: center;
-  background: rgba(18, 12, 11, 0.85);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid var(--card-border);
-  border-radius: 999px;
-  padding: 4px;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
-  transition: border-color 0.25s, box-shadow 0.25s;
-}
-.audio-dock:hover, .audio-dock:focus-within {
-  border-color: var(--primary-light);
-  box-shadow: 0 8px 25px rgba(var(--er), 0.35);
-}
-.audio-btn {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  border: none;
-  background: transparent;
-  color: var(--text);
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-  transition: transform 0.2s, color 0.2s;
-  flex-shrink: 0;
-}
-.audio-btn:hover {
-  color: var(--primary-light);
-  transform: scale(1.06);
-}
-.audio-btn svg {
-  width: 20px;
-  height: 20px;
-  stroke: currentColor;
-  stroke-width: 2;
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.audio-slider-container {
-  max-width: 0;
-  opacity: 0;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding-right: 0;
-  transition: max-width 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease, padding 0.3s;
-}
-.audio-dock:hover .audio-slider-container,
-.audio-dock:focus-within .audio-slider-container {
-  max-width: 140px;
-  opacity: 1;
-  padding-right: 12px;
-}
-.audio-slider {
-  width: 82px;
-  height: 4px;
-  accent-color: var(--spotify);
-  cursor: pointer;
-  border-radius: 4px;
-  background: rgba(255, 255, 255, 0.15);
-  outline: none;
-}
-.volume-val {
-  font-size: 0.74rem;
-  font-weight: 700;
-  color: var(--text-muted);
-  min-width: 30px;
-  font-variant-numeric: tabular-nums;
-}
-
-/* Floating Card Scale / Zoom Dock (Bottom Right) */
-.scale-dock {
-  position: fixed;
-  z-index: 55;
-  bottom: calc(env(safe-area-inset-bottom, 0px) + 18px);
-  right: 18px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(16, 10, 10, 0.88);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid var(--card-border);
-  border-radius: 999px;
-  padding: 6px 12px;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7), 0 0 20px rgba(var(--er), 0.2);
-  transition: border-color 0.25s, box-shadow 0.25s, transform 0.2s;
-  user-select: none;
-}
-.scale-dock:hover {
-  border-color: var(--primary-light);
-  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.85), 0 0 25px rgba(var(--er), 0.35);
-  transform: translateY(-2px);
-}
-.scale-btn {
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(255, 255, 255, 0.06);
-  color: var(--text);
-  font-family: inherit;
-  font-size: 1rem;
-  font-weight: 700;
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-  line-height: 1;
-  transition: all 0.2s;
-}
-.scale-btn:hover {
-  background: rgba(var(--er), 0.3);
-  border-color: var(--primary-light);
-  color: #fff;
-  transform: scale(1.1);
-}
-.scale-slider {
-  width: 90px;
-  height: 4px;
-  accent-color: var(--primary-light);
-  cursor: pointer;
-  border-radius: 4px;
-  background: rgba(255, 255, 255, 0.15);
-  outline: none;
-}
-.scale-indicator {
-  font-size: 0.74rem;
-  font-weight: 700;
-  color: var(--primary-light);
-  min-width: 36px;
-  text-align: right;
-  cursor: pointer;
-  background: none;
-  border: none;
-  font-family: inherit;
-  font-variant-numeric: tabular-nums;
-}
-.scale-indicator:hover {
-  text-decoration: underline;
-}
-
-/* Main Layout */
-main {
-  position: relative;
-  z-index: 10;
-  min-height: 100vh;
-  min-height: 100dvh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 48px 16px 72px;
-}
-
-/* Holographic 3D Card Wrapper */
-.card-wrapper {
-  perspective: 1200px;
-  width: 100%;
-  max-width: 430px;
-  transform-origin: center center;
-  display: flex;
-  justify-content: center;
-}
-
-.card {
-  width: 100%;
-  background: var(--bg-card);
-  border-radius: 28px;
-  padding: 24px 20px 22px;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid var(--card-border);
-  box-shadow: 
-    0 32px 70px rgba(0, 0, 0, 0.8),
-    0 0 calc(60px * var(--g)) rgba(var(--er), calc(0.18 * var(--g))),
-    inset 0 1px 1px var(--card-border-top);
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-  opacity: 0;
-  transform: translateY(24px) scale(0.96);
-  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s ease-out;
-  will-change: transform, opacity;
-  contain: layout style;
-}
-.card.in {
-  opacity: 1;
-  transform: translateY(0) scale(1);
-}
-
-/* Dynamic glare overlay */
-.card-shine {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle 320px at var(--mx, 50%) var(--my, 20%), rgba(255, 255, 255, 0.09), transparent 75%);
-  pointer-events: none;
-  z-index: 3;
-  mix-blend-mode: overlay;
-  transition: opacity 0.3s;
-}
-
-/* Top Metallic Edge */
-.card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 12%;
-  right: 12%;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(var(--er2), 0.9), #fff, rgba(var(--er2), 0.9), transparent);
-  pointer-events: none;
-  z-index: 4;
-}
-
-/* Avatar Section (Clean, eye-friendly, no crown) */
-.avatar-section {
-  position: relative;
-  width: 104px;
-  height: 104px;
-  margin: 6px auto 16px;
-}
-.avatar-halo {
-  position: absolute;
-  inset: -6px;
-  border-radius: 50%;
-  background: conic-gradient(from 0deg, var(--primary), var(--primary-light), var(--spotify), var(--primary));
-  opacity: calc(0.75 * var(--g));
-  filter: blur(8px);
-  animation: rotateSpin 12s linear infinite;
-  transform: translateZ(0);
-}
-@keyframes rotateSpin {
-  100% { transform: rotate(360deg); }
-}
-.avatar-ring {
-  position: absolute;
-  inset: -3px;
-  border-radius: 50%;
-  background: conic-gradient(from 180deg, #fff, transparent 35%, var(--primary-light) 65%, transparent);
-  animation: rotateSpin 8s linear infinite reverse;
-  transform: translateZ(0);
-}
-.avatar-btn {
-  position: relative;
-  z-index: 4;
-  width: 100%;
-  height: 100%;
-  border-radius: 50%;
-  padding: 0;
-  border: 2px solid rgba(255, 255, 255, 0.4);
-  background: #0e0706;
-  overflow: hidden;
-  cursor: pointer;
-  outline: none;
-  box-shadow: 0 0 calc(28px * var(--g)) rgba(var(--er), calc(0.5 * var(--g)));
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
-}
-.avatar-btn:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 calc(40px * var(--g)) rgba(var(--er2), calc(0.8 * var(--g)));
-}
-.avatar-btn img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-/* Sound Wave Equalizer Badge on Avatar */
-.avatar-wave-badge {
-  position: absolute;
-  bottom: -2px;
-  right: -2px;
-  z-index: 6;
-  background: rgba(14, 8, 7, 0.95);
-  border: 1px solid rgba(var(--er2), 0.6);
-  border-radius: 999px;
-  padding: 3px 7px;
-  display: flex;
-  align-items: center;
-  gap: 2.5px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.8);
-}
-.eq-bar {
-  width: 2.2px;
-  height: 10px;
-  background: var(--primary-light);
-  border-radius: 2px;
-  animation: eqPulse 1.2s ease-in-out infinite;
-}
-.eq-bar:nth-child(1) { height: 6px; animation-delay: 0.1s; }
-.eq-bar:nth-child(2) { height: 11px; animation-delay: 0.35s; }
-.eq-bar:nth-child(3) { height: 8px; animation-delay: 0.2s; }
-.eq-bar:nth-child(4) { height: 12px; animation-delay: 0.45s; }
-@keyframes eqPulse {
-  0%, 100% { transform: scaleY(0.35); }
-  50% { transform: scaleY(1.15); }
-}
-
-/* Title & Spotify Verified Check */
-.artist-name-wrap {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-}
-h1 {
-  font-family: var(--font-spotify);
-  font-size: 2.2rem;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-  background: linear-gradient(180deg, #ffffff 40%, var(--primary-light) 95%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 calc(28px * var(--g)) rgba(var(--er2), calc(0.4 * var(--g)));
-}
-.name-verified {
-  width: 22px;
-  height: 22px;
-  fill: var(--spotify);
-  flex-shrink: 0;
-  filter: drop-shadow(0 0 8px rgba(30, 215, 96, 0.5));
-}
-
-.bio-wrap {
-  min-height: 2em;
-  margin: 8px 0 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 8px;
-}
-.bio {
-  color: #f7ebe6;
-  font-size: 0.94rem;
-  font-weight: 500;
-  letter-spacing: 0.01em;
-  line-height: 1.4;
-}
-.bio::after {
-  content: "";
-  display: inline-block;
-  width: 2px;
-  height: 1.05em;
-  margin-left: 5px;
-  vertical-align: -2px;
-  background: var(--primary-light);
-  box-shadow: 0 0 6px var(--primary-light);
-  animation: blink 0.9s steps(1) infinite;
-}
-@keyframes blink { 50% { opacity: 0; } }
-
-/* Stats Row: ONLY Görüntülenme / Dinleyici */
-.stats-row {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 14px;
-}
-.stat-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--text-muted);
-}
-.stat-pill svg {
-  width: 14px;
-  height: 14px;
-  stroke: var(--spotify);
-  stroke-width: 2;
-  fill: none;
-}
-.stat-pill strong, .stat-pill span {
-  color: #fff;
-  font-weight: 700;
-}
-
-/* Modern Segmented Tabs - 3 Main Tabs (Spotify Style) */
-.tabs {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
-  background: rgba(0, 0, 0, 0.45);
-  padding: 5px;
-  border-radius: 16px;
-  margin: 20px 0 18px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-}
-.tab-btn {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-  padding: 9px 4px;
-  background: none;
-  border: none;
-  border-radius: 12px;
-  color: var(--text-muted);
-  font-family: inherit;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  cursor: pointer;
-  transition: all 0.22s ease;
-}
-.tab-btn svg {
-  width: 18px;
-  height: 18px;
-  stroke: currentColor;
-  stroke-width: 2;
-  fill: none;
-  flex-shrink: 0;
-  transition: transform 0.2s;
-}
-.tab-btn:hover {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.05);
-}
-.tab-btn:hover svg {
-  transform: translateY(-2px);
-}
-.tab-btn.active {
-  background: linear-gradient(135deg, rgba(var(--er), 0.32), rgba(var(--er2), 0.18));
-  color: #fff;
-  border: 1px solid rgba(var(--er2), 0.5);
-  box-shadow: 0 4px 14px rgba(var(--er), 0.25);
-}
-.tab-btn.active svg {
-  stroke: var(--primary-light);
-  transform: translateY(-1px);
-}
-
-/* Tab Content Panes */
-.tab-pane {
-  display: none;
-  animation: paneIn 0.32s cubic-bezier(0.16, 1, 0.3, 1);
-}
-.tab-pane.active {
-  display: block;
-}
-@keyframes paneIn {
-  from { opacity: 0; transform: translateY(10px) scale(0.98); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-/* --- TAB 1: MUSIC & TRACKS --- */
-.spotify-cta-btn {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 13px 16px;
-  border-radius: 16px;
-  border: 1px solid rgba(30, 215, 96, 0.4);
-  background: linear-gradient(135deg, rgba(30, 215, 96, 0.2), rgba(15, 75, 35, 0.1));
-  color: #f0fff4;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 0.92rem;
-  cursor: pointer;
-  margin-bottom: 14px;
-  transition: transform 0.2s, background 0.2s, box-shadow 0.2s, border-color 0.2s;
-  box-shadow: 0 6px 20px rgba(30, 215, 96, 0.15);
-}
-.spotify-cta-btn:hover {
-  background: linear-gradient(135deg, rgba(30, 215, 96, 0.3), rgba(15, 75, 35, 0.2));
-  border-color: rgba(30, 215, 96, 0.8);
-  transform: translateY(-2px);
-  box-shadow: 0 10px 28px rgba(30, 215, 96, 0.3);
-}
-.spotify-cta-btn .left {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.spotify-cta-btn .left svg {
-  width: 24px;
-  height: 24px;
-  fill: var(--spotify);
-}
-.spotify-cta-btn .sub {
-  display: block;
-  font-size: 0.72rem;
-  font-weight: 500;
-  color: #a7f3d0;
-  text-align: left;
-}
-.spotify-cta-btn .arrow-icon {
-  width: 18px;
-  height: 18px;
-  stroke: currentColor;
-  stroke-width: 2;
-  fill: none;
-  transition: transform 0.2s;
-}
-.spotify-cta-btn:hover .arrow-icon {
-  transform: translateX(4px);
-}
-
-.section-subhead {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin: 14px 2px 10px;
-  font-size: 0.8rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--text-muted);
-}
-.section-subhead span:first-child {
-  color: var(--primary-light);
-}
-
-/* Interactive Spotify Tracks List */
-.track-list {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-bottom: 14px;
-}
-.track-item {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 12px 14px;
-  background: rgba(255, 255, 255, 0.035);
-  border: 1px solid rgba(255, 255, 255, 0.07);
-  border-radius: 14px;
-  transition: all 0.2s ease;
-  position: relative;
-  overflow: hidden;
-}
-.track-item:hover {
-  background: rgba(var(--er), 0.12);
-  border-color: rgba(var(--er2), 0.4);
-  transform: translateX(2px);
-}
-.track-item.playing {
-  background: rgba(30, 215, 96, 0.12);
-  border-color: rgba(30, 215, 96, 0.5);
-  box-shadow: 0 4px 18px rgba(30, 215, 96, 0.2);
-}
-.track-left {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-align: left;
-}
-.track-play-btn {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.08);
-  display: grid;
-  place-items: center;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  color: #fff;
-  cursor: pointer;
-  transition: transform 0.2s, background 0.2s, border-color 0.2s, box-shadow 0.2s;
-  flex-shrink: 0;
-}
-.track-play-btn:hover {
-  background: var(--spotify);
-  border-color: var(--spotify);
-  color: #050304;
-  transform: scale(1.1);
-  box-shadow: 0 0 16px var(--spotify-glow);
-}
-.track-item.playing .track-play-btn {
-  background: var(--spotify);
-  border-color: var(--spotify);
-  color: #050304;
-}
-.track-play-btn svg {
-  width: 15px;
-  height: 15px;
-  fill: currentColor;
-}
-.track-play-btn .icon-play {
-  margin-left: 2px;
-}
-.track-play-btn .icon-pause {
-  display: none;
-}
-.track-item.playing .track-play-btn .icon-play {
-  display: none;
-}
-.track-item.playing .track-play-btn .icon-pause {
-  display: block;
-}
-
-.track-info {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-.track-info-title {
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: #fff;
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
-.track-title-link {
-  color: inherit;
-  text-decoration: none;
-  transition: color 0.2s;
-}
-.track-title-link:hover {
-  color: var(--spotify);
-  text-decoration: underline;
-}
-.track-tag {
-  font-size: 0.65rem;
-  font-weight: 800;
-  letter-spacing: 0.05em;
-  padding: 2px 6px;
-  border-radius: 4px;
-  background: rgba(var(--er), 0.35);
-  color: var(--primary-light);
-}
-.track-tag.explicit {
-  background: rgba(255, 255, 255, 0.15);
-  color: #e5e5e5;
-}
-.track-info-streams {
-  font-size: 0.74rem;
-  color: var(--text-muted);
-}
-
-.track-right {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.track-wave-anim {
-  display: flex;
-  align-items: flex-end;
-  gap: 2.5px;
-  height: 14px;
-  opacity: 0;
-  transition: opacity 0.2s;
-}
-.track-item.playing .track-wave-anim {
-  opacity: 1;
-}
-.track-wave-anim span {
-  width: 2.2px;
-  height: 100%;
-  background: var(--spotify);
-  border-radius: 2px;
-  animation: waveBar 0.9s ease-in-out infinite alternate;
-}
-.track-wave-anim span:nth-child(1) { animation-delay: 0.1s; height: 40%; }
-.track-wave-anim span:nth-child(2) { animation-delay: 0.3s; height: 100%; }
-.track-wave-anim span:nth-child(3) { animation-delay: 0.2s; height: 70%; }
-.track-wave-anim span:nth-child(4) { animation-delay: 0.4s; height: 50%; }
-@keyframes waveBar {
-  0% { transform: scaleY(0.3); }
-  100% { transform: scaleY(1); }
-}
-
-.track-spotify-link {
-  color: var(--text-muted);
-  display: grid;
-  place-items: center;
-  padding: 6px;
-  border-radius: 50%;
-  transition: color 0.2s, transform 0.2s;
-}
-.track-spotify-link:hover {
-  color: var(--spotify);
-  transform: scale(1.15);
-}
-.track-spotify-link svg {
-  width: 18px;
-  height: 18px;
-  fill: currentColor;
-}
-
-/* Audio Status Pill for active playback */
-.playback-status-bar {
-  display: none;
-  align-items: center;
-  justify-content: space-between;
-  padding: 8px 12px;
-  background: rgba(30, 215, 96, 0.08);
-  border: 1px solid rgba(30, 215, 96, 0.3);
-  border-radius: 12px;
-  font-size: 0.76rem;
-  color: #a7f3d0;
-  margin-top: 6px;
-  animation: paneIn 0.25s ease;
-}
-.playback-status-bar.active {
-  display: flex;
-}
-.playback-status-bar .left {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-.live-indicator-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--spotify);
-  box-shadow: 0 0 8px var(--spotify);
-  animation: radarWave 1.4s infinite;
-}
-@keyframes radarWave {
-  0% { transform: scale(0.7); opacity: 1; }
-  100% { transform: scale(2.2); opacity: 0; }
-}
-
-/* --- TAB 2: HAKKIMDA (Muaz Erşahin & İletişim) --- */
-.about-box {
-  background: linear-gradient(135deg, rgba(28, 16, 15, 0.92), rgba(14, 8, 8, 0.92));
-  border: 1.5px solid rgba(var(--er2), 0.35);
-  border-radius: 20px;
-  padding: 24px 18px 20px;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.15);
-}
-.about-box::after {
-  content: "";
-  position: absolute;
-  top: -40%;
-  right: -40%;
-  width: 90%;
-  height: 90%;
-  background: radial-gradient(circle, rgba(var(--er2), 0.14), transparent 70%);
-  pointer-events: none;
-}
-.about-quote {
-  font-family: var(--font-spotify);
-  font-size: 1.22rem;
-  font-weight: 800;
-  letter-spacing: -0.01em;
-  line-height: 1.45;
-  color: #ffffff;
-  text-shadow: 0 2px 14px rgba(var(--er), 0.4);
-}
-.about-divider {
-  width: 44px;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(var(--er2), 0.75), transparent);
-  margin: 16px auto 14px;
-  border-radius: 2px;
-}
-.about-profile-info {
-  display: flex;
-  flex-direction: column;
-  gap: 13px;
-  align-items: center;
-  width: 100%;
-}
-.about-label {
-  font-size: 0.67rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  margin-bottom: 3px;
-  display: block;
-}
-.about-name-tag {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.about-name-val {
-  font-size: 1.28rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  background: linear-gradient(180deg, #ffffff 30%, var(--primary-light) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 20px rgba(var(--er2), 0.3);
-}
-.about-contact-group {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.about-email-card {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px 14px;
-  border-radius: 14px;
-  border: 1px solid rgba(var(--er2), 0.3);
-  background: rgba(var(--er), 0.1);
-  color: #fff;
-  text-decoration: none;
-  transition: all 0.22s ease;
-  position: relative;
-  overflow: hidden;
-}
-.about-email-card:hover {
-  background: rgba(var(--er), 0.22);
-  border-color: var(--primary-light);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 22px rgba(var(--er), 0.3);
-}
-.about-email-card .email-left {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  text-align: left;
-  min-width: 0;
-}
-.email-icon-box {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.07);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  display: grid;
-  place-items: center;
-  color: var(--primary-light);
-  flex-shrink: 0;
-}
-.email-icon-box svg {
-  width: 18px;
-  height: 18px;
-  stroke: currentColor;
-  stroke-width: 2;
-  fill: none;
-}
-.email-text-wrap {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-}
-.email-title {
-  font-size: 0.7rem;
-  font-weight: 700;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
-.email-address {
-  font-size: 0.84rem;
-  font-weight: 700;
-  color: #fff;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.email-actions {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-.email-copy-btn {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: var(--text-muted);
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-  transition: all 0.2s;
-  flex-shrink: 0;
-}
-.email-copy-btn:hover {
-  background: var(--primary-light);
-  border-color: var(--primary-light);
-  color: #060404;
-  transform: scale(1.08);
-}
-.email-copy-btn svg {
-  width: 15px;
-  height: 15px;
-  stroke: currentColor;
-  stroke-width: 2;
-  fill: none;
-}
-.about-author-sub {
-  margin-top: 4px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-.status-live-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--gold);
-  box-shadow: 0 0 8px var(--gold);
-  display: inline-block;
-}
-
-/* --- TAB 3: BAĞLANTILAR & SOSYAL --- */
-.links-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-}
-.social-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 12px 15px;
-  border-radius: 14px;
-  border: 1px solid var(--card-border);
-  background: rgba(var(--er), 0.07);
-  color: var(--text);
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 0.9rem;
-  transition: all 0.2s ease;
-  position: relative;
-  overflow: hidden;
-}
-.social-card:hover {
-  background: rgba(var(--er), 0.18);
-  border-color: var(--primary-light);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(var(--er), 0.22);
-}
-.social-card .left-group {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-align: left;
-}
-.social-icon-box {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  display: grid;
-  place-items: center;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  flex-shrink: 0;
-}
-.social-icon-box svg {
-  width: 19px;
-  height: 19px;
-  fill: currentColor;
-}
-.social-card .handle {
-  display: block;
-  font-size: 0.72rem;
-  font-weight: 500;
-  color: var(--text-muted);
-}
-.social-card .arrow-right {
-  width: 16px;
-  height: 16px;
-  stroke: var(--text-muted);
-  stroke-width: 2;
-  fill: none;
-  transition: transform 0.2s, stroke 0.2s;
-}
-.social-card:hover .arrow-right {
-  transform: translateX(4px);
-  stroke: #fff;
-}
-.social-card.instagram:hover .social-icon-box {
-  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
-  border-color: transparent;
-  color: #fff;
-}
-.social-card.tiktok:hover .social-icon-box {
-  background: #000;
-  border-color: #25f4ee;
-  box-shadow: -2px 0 0 #fe2c55, 2px 0 0 #25f4ee;
-}
-.social-card.booking-card {
-  border-color: rgba(245, 158, 11, 0.35);
-  background: rgba(245, 158, 11, 0.08);
-}
-.social-card.booking-card:hover {
-  background: rgba(245, 158, 11, 0.2);
-  border-color: var(--gold);
-}
-.social-card.booking-card .social-icon-box {
-  color: var(--gold);
-}
-
-/* Footer Note */
-.site-footer {
-  margin-top: 22px;
-  font-size: 0.72rem;
-  color: rgba(255, 255, 255, 0.35);
-  letter-spacing: 0.04em;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 3px;
-}
-.site-footer .official-seal {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  color: var(--gold);
-  font-weight: 700;
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-}
-
-/* Toast Notification */
-#toast {
-  position: fixed;
-  bottom: 24px;
-  left: 50%;
-  transform: translateX(-50%) translateY(50px);
-  z-index: 120;
-  background: rgba(22, 12, 11, 0.95);
-  border: 1.5px solid var(--primary-light);
-  color: #fff;
-  padding: 10px 20px;
-  border-radius: 999px;
-  font-size: 0.84rem;
-  font-weight: 700;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 20px rgba(var(--er), 0.35);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  pointer-events: none;
-  opacity: 0;
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
-}
-#toast.show {
-  opacity: 1;
-  transform: translateX(-50%) translateY(0);
-}
-
-/* Reduced Motion */
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .nav-links{display:none}
+  .hero-grid{grid-template-columns:1fr;align-items:start;gap:28px}
+  .hero-photo{justify-self:stretch;width:100%}
+  .hero-photo img{
+    width:100%;height:clamp(190px,46vw,300px);
+    object-fit:cover;object-position:center 22%;
   }
+  .about-grid{grid-template-columns:1fr;grid-template-areas:"quote" "body" "facts";gap:0}
+  .about-grid .about-body{margin-top:30px}
+  .about-grid .about-facts{margin-top:34px}
+  .links{grid-template-columns:1fr}
+  .spec{grid-template-columns:1fr}
+  .spec > div{border-right:0;border-bottom:1px solid rgba(255,255,255,.09);padding:16px 20px}
+  .spec > div:last-child{border-bottom:0}
+}
+@media (max-width:560px){
+  .site-header .btn-small span{display:none}
+  .site-header .btn-small{padding:0 12px}
+  .track{grid-template-columns:52px minmax(0,1fr) auto;gap:14px;padding:12px 14px}
+  .track-idx{display:none}
+  .track-art{width:52px;height:52px}
+  .track-open{display:none}
+  .track-meta{font-size:.74rem}
+  .hero-actions .btn{width:100%}
+  .sec-note{display:none}
+  .about-facts{grid-template-columns:1fr}
+  .footer-inner{align-items:flex-start;flex-direction:column}
 }
 </style>
 </head>
 
 <body>
-<div class="blob b1"></div>
-<div class="blob b2"></div>
-<div class="blob b3"></div>
-<canvas id="bg"></canvas>
-<div class="ambient-grid"></div>
-<div class="vignette"></div>
-<div class="glow-center"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+<div class="bg" aria-hidden="true">
+  <div class="bg-photo"></div>
+  <span class="g1"></span><span class="g2"></span><span class="g3"></span><span class="g4"></span>
+  <span class="beam b1"></span><span class="beam b2"></span>
+  <span class="bokeh">
+    <i style="--x:6%;--s:4px;--d:34s;--dl:-2s"></i>
+    <i style="--x:12%;--s:2px;--d:44s;--dl:-18s"></i>
+    <i style="--x:19%;--s:6px;--d:38s;--dl:-9s"></i>
+    <i style="--x:27%;--s:3px;--d:48s;--dl:-30s"></i>
+    <i style="--x:34%;--s:5px;--d:32s;--dl:-14s"></i>
+    <i style="--x:42%;--s:2px;--d:40s;--dl:-25s"></i>
+    <i style="--x:51%;--s:7px;--d:52s;--dl:-5s"></i>
+    <i style="--x:58%;--s:3px;--d:36s;--dl:-20s"></i>
+    <i style="--x:66%;--s:4px;--d:46s;--dl:-11s"></i>
+    <i style="--x:74%;--s:2px;--d:30s;--dl:-27s"></i>
+    <i style="--x:83%;--s:6px;--d:42s;--dl:-16s"></i>
+    <i style="--x:91%;--s:3px;--d:50s;--dl:-7s"></i>
+  </span>
+</div>
+<a class="skip-link" href="#main">İçeriğe geç</a>
 
-<!-- Tap to Enter Entrance Screen -->
-<div id="enter-screen" role="button" aria-label="Sanatçı Sayfasına Giriş" tabindex="0">
-  <span class="enter-brand">RREE <span>•</span> OFFICIAL</span>
-  <div class="enter-ripple-wrap">
-    <div class="enter-btn-circle">
-      <svg viewBox="0 0 24 24"><polygon points="8 5 19 12 8 19 8 5"/></svg>
+<header class="site-header glass">
+  <div class="wrap nav glass">
+    <a class="brand" href="#top" aria-label="rree — sayfa başı">rree<i>.</i></a>
+    <nav class="nav-links" aria-label="Bölümler">
+      <a href="#parcalar">Parçalar</a>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#baglantilar">Bağlantılar</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-small" href="https://open.spotify.com/artist/4cTf5JDneH7BdQTJCFXAt6" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.52 17.34a.75.75 0 0 1-1.03.25c-2.82-1.72-6.36-2.11-10.54-1.16a.75.75 0 1 1-.33-1.46c4.57-1.05 8.5-.6 11.65 1.34.35.22.46.68.25 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.98-8.15-2.56-11.97-1.4a.94.94 0 1 1-.54-1.8c4.36-1.32 9.78-.68 13.49 1.6.44.27.58.85.31 1.29zm.13-3.4C15.24 8.4 8.85 8.2 5.16 9.32a1.12 1.12 0 1 1-.65-2.15c4.23-1.28 11.27-1.04 15.72 1.6a1.12 1.12 0 0 1-1.11 1.9z"/></svg>
+        <span lang="en" style="text-transform:none">SPOTIFY</span>
+      </a>
     </div>
   </div>
-  <div class="enter-txt">GİRMEK İÇİN DOKUN</div>
-  <div class="enter-hint">
-    <span>🎧</span> En iyi deneyim için kulaklık & ses önerilir
-  </div>
-</div>
+</header>
 
-<!-- Floating Audio Control with Hover Volume Slider (Top Right) -->
-<div class="audio-dock" id="audio-dock">
-  <button class="audio-btn" id="audio-toggle-btn" aria-label="Sesi Aç/Kapat" title="Sesi Aç/Kapat">
-    <svg id="audio-icon" viewBox="0 0 24 24">
-      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
-      <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/>
-    </svg>
-  </button>
-  <div class="audio-slider-container">
-    <input type="range" class="audio-slider" id="volume-slider" min="0" max="100" value="80" aria-label="Ses Seviyesi">
-    <span class="volume-val" id="volume-val">80%</span>
-  </div>
-</div>
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="hero-label" data-enter>Resmî sanatçı sayfası</p>
+          <h1 data-enter>rree<i>.</i></h1>
+        </div>
 
-<!-- Floating Scale / Zoom Dock (Bottom Right) -->
-<div class="scale-dock" id="scale-dock" title="Kart Boyutunu Ayarla">
-  <button class="scale-btn" id="scale-dec" aria-label="Küçült" title="Küçült">-</button>
-  <input type="range" class="scale-slider" id="scale-slider" min="65" max="115" step="1" value="88" aria-label="Ölçek">
-  <button class="scale-btn" id="scale-inc" aria-label="Büyüt" title="Büyüt">+</button>
-  <button class="scale-indicator" id="scale-reset" title="Varsayılan Boyuta Sıfırla">88%</button>
-</div>
+        <figure class="hero-photo" data-enter>
+          <img src="assets/rree.jpg" alt="rree — Muaz Erşahin, stüdyoda mikrofonla" width="542" height="640">
+        </figure>
+      </div>
 
-<!-- Hidden Audio Player for Spotify 30s Track Previews -->
-<audio id="preview-audio" preload="none"></audio>
-
-<!-- Main Bio-Link Card -->
-<main>
-  <div class="card-wrapper" id="card-wrapper">
-    <section class="card" id="card">
-      <div class="card-shine" id="card-shine"></div>
-
-      <!-- Avatar with Minimal Ring & Halo (No eye-straining crown pin) -->
-      <div class="avatar-section">
-        <div class="avatar-halo"></div>
-        <div class="avatar-ring"></div>
-        <button class="avatar-btn" id="avatar" type="button" aria-label="Sekmeler Arasında Geçiş Yap" title="Sekmeler Arasında Geçiş Yap (Parçalar • Hakkımda • Bağlantılar)">
-          <img alt="rree (Muaz)" src="data:image/jpeg;base64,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">
-        </button>
-        <div class="avatar-wave-badge" title="Live Bass">
-          <span class="eq-bar"></span>
-          <span class="eq-bar"></span>
-          <span class="eq-bar"></span>
-          <span class="eq-bar"></span>
+      <div class="hero-copy-block">
+        <p class="hero-name" data-enter>Muaz Erşahin</p>
+        <p class="hero-copy" data-enter>Türkçe drill ve trap. İki tekli: “Sonkez” ve “majesté”.</p>
+        <div class="hero-actions" data-enter>
+          <a class="btn btn-primary" href="https://open.spotify.com/artist/4cTf5JDneH7BdQTJCFXAt6" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.52 17.34a.75.75 0 0 1-1.03.25c-2.82-1.72-6.36-2.11-10.54-1.16a.75.75 0 1 1-.33-1.46c4.57-1.05 8.5-.6 11.65 1.34.35.22.46.68.25 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.98-8.15-2.56-11.97-1.4a.94.94 0 1 1-.54-1.8c4.36-1.32 9.78-.68 13.49 1.6.44.27.58.85.31 1.29zm.13-3.4C15.24 8.4 8.85 8.2 5.16 9.32a1.12 1.12 0 1 1-.65-2.15c4.23-1.28 11.27-1.04 15.72 1.6a1.12 1.12 0 0 1-1.11 1.9z"/></svg>
+            <span lang="en" style="text-transform:none">SPOTIFY</span>'da dinle
+          </a>
+          <a class="btn btn-ghost" href="#parcalar">Parçalar</a>
         </div>
       </div>
 
-      <!-- Artist Name & Verified Check -->
-      <div class="artist-name-wrap">
-        <h1>rree</h1>
-        <svg class="name-verified" viewBox="0 0 24 24" title="Spotify Onaylı Sanatçı">
-          <path d="M12 1l2.6 2.1 3.3-.2 1.2 3.1 2.8 1.8-.9 3.2 .9 3.2-2.8 1.8-1.2 3.1-3.3-.2L12 23l-2.6-2.1-3.3.2-1.2-3.1-2.8-1.8.9-3.2-.9-3.2 2.8-1.8 1.2-3.1 3.3.2z"/>
-          <path d="M8 12.2l2.6 2.6L16 9.4" fill="none" stroke="#060404" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-
-      <!-- Dynamic Bio Typewriter -->
-      <div class="bio-wrap">
-        <p class="bio" id="bio"></p>
-      </div>
-
-      <!-- Stats: SADECE Görüntülenme / Dinleyici -->
-      <div class="stats-row">
-        <div class="stat-pill">
-          <svg viewBox="0 0 24 24"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
-          <span id="count">0</span> görüntülenme
+      <dl class="spec glass">
+        <div data-enter>
+          <dt>Tarz</dt>
+          <dd>Drill &amp; trap</dd>
         </div>
+        <div data-enter>
+          <dt>Son çıkış</dt>
+          <dd>20 Kasım 2026</dd>
+        </div>
+        <div data-enter>
+          <dt>Booking</dt>
+          <dd><a href="mailto:muaz.ersahin@icloud.com">muaz.ersahin@icloud.com</a></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="parcalar">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="sec-num">01</span>
+        <h2 class="sec-title">Parçalar</h2>
+        <span class="sec-note">Spotify ön izlemesi</span>
       </div>
 
-      <!-- Modern Segmented Tabs - Parçalar, Hakkımda, Bağlantılar -->
-      <nav class="tabs" role="tablist">
-        <button class="tab-btn active" data-tab="music" role="tab" aria-selected="true">
-          <svg viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-          Parçalar
-        </button>
-        <button class="tab-btn" data-tab="about" role="tab" aria-selected="false">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-          Hakkımda
-        </button>
-        <button class="tab-btn" data-tab="links" role="tab" aria-selected="false">
-          <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-          Bağlantılar
-        </button>
-      </nav>
-
-      <!-- TAB 1: MUSIC & TRACKS (Direkt Spotify Ön İzlemeli) -->
-      <div class="tab-pane active" id="pane-music">
-        <!-- Spotify Direct Profile Link -->
-        <a class="spotify-cta-btn" href="https://open.spotify.com/intl-tr/artist/56wWZVeceGZulKIh3dKBo8" target="_blank" rel="noopener">
-          <div class="left">
-            <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.52 17.34a.75.75 0 0 1-1.03.25c-2.82-1.72-6.36-2.11-10.54-1.16a.75.75 0 1 1-.33-1.46c4.57-1.05 8.5-.6 11.65 1.34.35.22.46.68.25 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.98-8.15-2.56-11.97-1.4a.94.94 0 1 1-.54-1.8c4.36-1.32 9.78-.68 13.49 1.6.44.27.58.85.31 1.29zm.13-3.4C15.24 8.4 8.85 8.2 5.16 9.32a1.12 1.12 0 1 1-.65-2.15c4.23-1.28 11.27-1.04 15.72 1.6a1.12 1.12 0 0 1-1.11 1.9z"/></svg>
-            <div>
-              <div>Spotify Sanatçı Profili</div>
-              <span class="sub">Tüm diskografi & yeni tekliler</span>
-            </div>
+      <ol class="tracks" data-reveal>
+        <li class="track" data-preview="https://p.scdn.co/mp3-preview/15e9500347a37e10c10d650fd164bb09f216e464" data-title="Sonkez">
+          <span class="track-idx" aria-hidden="true">01</span>
+          <img class="track-art" src="assets/art-sonkez.jpg" alt="Sonkez tekli kapağı" width="300" height="300" loading="lazy">
+          <div>
+            <h3 class="track-title">Sonkez</h3>
+            <p class="track-meta">Single · 2:35</p>
+            <div class="track-progress" aria-hidden="true"><span></span></div>
           </div>
-          <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <button class="play-btn" type="button" aria-label="Sonkez — ön izlemeyi çal">
+            <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+          </button>
+          <a class="track-open" href="https://open.spotify.com/track/2fCQghjp9Hx8yVKzo0BSVM" target="_blank" rel="noopener" aria-label="Sonkez — Spotify'da aç">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+          </a>
+        </li>
+
+        <li class="track" data-preview="https://p.scdn.co/mp3-preview/c5d2f0bc21a04ebef29d79679ae0a2cddb117ba9" data-title="majesté">
+          <span class="track-idx" aria-hidden="true">02</span>
+          <img class="track-art" src="assets/art-majeste.jpg" alt="majesté tekli kapağı" width="300" height="300" loading="lazy">
+          <div>
+            <h3 class="track-title">majesté</h3>
+            <p class="track-meta">Single · 2:41</p>
+            <div class="track-progress" aria-hidden="true"><span></span></div>
+          </div>
+          <button class="play-btn" type="button" aria-label="majesté — ön izlemeyi çal">
+            <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+          </button>
+          <a class="track-open" href="https://open.spotify.com/track/5xrgb0jOSEtCI2pcNqlwTM" target="_blank" rel="noopener" aria-label="majesté — Spotify'da aç">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+          </a>
+        </li>
+      </ol>
+
+      <div class="tracks-foot" data-reveal>
+        <span>Ön izlemeler Spotify tarafından sağlanır.</span>
+        <a href="https://open.spotify.com/artist/4cTf5JDneH7BdQTJCFXAt6" target="_blank" rel="noopener">Spotify'da tümü</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="hakkimda">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="sec-num">02</span>
+        <h2 class="sec-title">Hakkımda</h2>
+      </div>
+
+      <div class="about-grid">
+        <blockquote class="quote" data-reveal>
+          <span class="quote-mark" aria-hidden="true">“</span>siz sevmeyin diye varım<i>.</i><span class="quote-mark" aria-hidden="true">”</span>
+        </blockquote>
+
+        <div class="about-body" data-reveal>
+          <p><strong>rree</strong>, Muaz Erşahin'in solo projesi. Tekliler Spotify'da yayınlanıyor; booking ve iş birlikleri için menajerlikle iletişime geçebilirsin.</p>
+
+          <div class="contact glass">
+            <div>
+              <span class="contact-label">Menajerlik &amp; booking</span>
+              <a href="mailto:muaz.ersahin@icloud.com">muaz.ersahin@icloud.com</a>
+            </div>
+            <button class="btn btn-ghost btn-small" type="button" data-copy="muaz.ersahin@icloud.com" data-copied="E-posta kopyalandı">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Kopyala
+            </button>
+          </div>
+        </div>
+
+        <dl class="about-facts glass" data-reveal>
+          <div>
+            <dt>Sanatçı</dt>
+            <dd>Muaz Erşahin</dd>
+          </div>
+          <div>
+            <dt>Proje</dt>
+            <dd>Solo</dd>
+          </div>
+          <div>
+            <dt>Dil</dt>
+            <dd>Türkçe</dd>
+          </div>
+          <div>
+            <dt>Platform</dt>
+            <dd>Spotify</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="baglantilar">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="sec-num">03</span>
+        <h2 class="sec-title">Bağlantılar</h2>
+        <span class="sec-note">Resmî hesaplar</span>
+      </div>
+
+      <div class="links" data-reveal>
+        <a class="link-card" href="https://open.spotify.com/artist/4cTf5JDneH7BdQTJCFXAt6" target="_blank" rel="noopener">
+          <span class="link-left">
+            <span class="link-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.52 17.34a.75.75 0 0 1-1.03.25c-2.82-1.72-6.36-2.11-10.54-1.16a.75.75 0 1 1-.33-1.46c4.57-1.05 8.5-.6 11.65 1.34.35.22.46.68.25 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.98-8.15-2.56-11.97-1.4a.94.94 0 1 1-.54-1.8c4.36-1.32 9.78-.68 13.49 1.6.44.27.58.85.31 1.29zm.13-3.4C15.24 8.4 8.85 8.2 5.16 9.32a1.12 1.12 0 1 1-.65-2.15c4.23-1.28 11.27-1.04 15.72 1.6a1.12 1.12 0 0 1-1.11 1.9z"/></svg>
+            </span>
+            <span>
+              <span class="link-name">Spotify</span>
+              <span class="link-handle">rree — sanatçı profili</span>
+            </span>
+          </span>
+          <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
         </a>
 
-        <!-- Official Popular Tracks Section (Fetched from Spotify Artist) -->
-        <div class="section-subhead">
-          <span>Öne Çıkan Parçalar</span>
-          <span style="font-size:0.7rem; color:var(--text-muted);">ÖN İZLEME DİNLE</span>
-        </div>
+        <a class="link-card" href="https://www.instagram.com/muazrshn" target="_blank" rel="noopener">
+          <span class="link-left">
+            <span class="link-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
+            </span>
+            <span>
+              <span class="link-name">Instagram</span>
+              <span class="link-handle">@muazrshn</span>
+            </span>
+          </span>
+          <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+        </a>
 
-        <div class="track-list">
-          <!-- Track 1: yorgun ama mutlu -->
-          <div class="track-item" id="track-item-1" data-preview="https://p.scdn.co/mp3-preview/1aaf03e8b0483a6f196abbe799e952ac221ba91a" data-title="yorgun ama mutlu">
-            <div class="track-left">
-              <button class="track-play-btn" type="button" aria-label="yorgun ama mutlu ön izleme çal/durdur" title="30sn Ön İzleme Dinle">
-                <svg class="icon-play" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-                <svg class="icon-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-              </button>
-              <div class="track-info">
-                <div class="track-info-title">
-                  <a href="https://open.spotify.com/intl-tr/track/6ISipDCO8cwHVPoMdjw192" target="_blank" rel="noopener" class="track-title-link">yorgun ama mutlu</a>
-                  <span class="track-tag">POPÜLER</span>
-                </div>
-                <div class="track-info-streams">Elyon, RREE, Xswong • Single • 2026</div>
-              </div>
-            </div>
-            <div class="track-right">
-              <div class="track-wave-anim">
-                <span></span><span></span><span></span><span></span>
-              </div>
-              <a class="track-spotify-link" href="https://open.spotify.com/intl-tr/track/6ISipDCO8cwHVPoMdjw192" target="_blank" rel="noopener" title="Spotify'da Dinle">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.52 17.34a.75.75 0 0 1-1.03.25c-2.82-1.72-6.36-2.11-10.54-1.16a.75.75 0 1 1-.33-1.46c4.57-1.05 8.5-.6 11.65 1.34.35.22.46.68.25 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.98-8.15-2.56-11.97-1.4a.94.94 0 1 1-.54-1.8c4.36-1.32 9.78-.68 13.49 1.6.44.27.58.85.31 1.29zm.13-3.4C15.24 8.4 8.85 8.2 5.16 9.32a1.12 1.12 0 1 1-.65-2.15c4.23-1.28 11.27-1.04 15.72 1.6a1.12 1.12 0 0 1-1.11 1.9z"/></svg>
-              </a>
-            </div>
-          </div>
+        <a class="link-card" href="https://www.tiktok.com/@muaz.rshn" target="_blank" rel="noopener">
+          <span class="link-left">
+            <span class="link-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 6.7a5.4 5.4 0 0 1-3.3-1.9A5.4 5.4 0 0 1 15 1.5h-3.4v13.3a2.9 2.9 0 1 1-2-2.8V8.5a6.3 6.3 0 1 0 5.4 6.3V8.4a8.7 8.7 0 0 0 4.9 1.5V6.5c-.1.1-.2.2-.3.2z"/></svg>
+            </span>
+            <span>
+              <span class="link-name">TikTok</span>
+              <span class="link-handle">@muaz.rshn</span>
+            </span>
+          </span>
+          <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+        </a>
 
-          <!-- Track 2: WAG1 -->
-          <div class="track-item" id="track-item-2" data-preview="https://p.scdn.co/mp3-preview/d3f3b1467f8c7de6d42b522cb5b53ecb8fd3fef4" data-title="WAG1">
-            <div class="track-left">
-              <button class="track-play-btn" type="button" aria-label="WAG1 ön izleme çal/durdur" title="30sn Ön İzleme Dinle">
-                <svg class="icon-play" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-                <svg class="icon-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-              </button>
-              <div class="track-info">
-                <div class="track-info-title">
-                  <a href="https://open.spotify.com/intl-tr/track/1a8GSThGsm7mKkULvqv5Hb" target="_blank" rel="noopener" class="track-title-link">WAG1</a>
-                  <span class="track-tag explicit">EXPLICIT</span>
-                </div>
-                <div class="track-info-streams">Elyon, RREE • Single • 2026</div>
-              </div>
-            </div>
-            <div class="track-right">
-              <div class="track-wave-anim">
-                <span></span><span></span><span></span><span></span>
-              </div>
-              <a class="track-spotify-link" href="https://open.spotify.com/intl-tr/track/1a8GSThGsm7mKkULvqv5Hb" target="_blank" rel="noopener" title="Spotify'da Dinle">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.52 17.34a.75.75 0 0 1-1.03.25c-2.82-1.72-6.36-2.11-10.54-1.16a.75.75 0 1 1-.33-1.46c4.57-1.05 8.5-.6 11.65 1.34.35.22.46.68.25 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.98-8.15-2.56-11.97-1.4a.94.94 0 1 1-.54-1.8c4.36-1.32 9.78-.68 13.49 1.6.44.27.58.85.31 1.29zm.13-3.4C15.24 8.4 8.85 8.2 5.16 9.32a1.12 1.12 0 1 1-.65-2.15c4.23-1.28 11.27-1.04 15.72 1.6a1.12 1.12 0 0 1-1.11 1.9z"/></svg>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Live Audio Preview Status Bar -->
-        <div class="playback-status-bar" id="playback-bar">
-          <div class="left">
-            <span class="live-indicator-dot"></span>
-            <span>Şu an çalıyor: <strong id="now-playing-title">-</strong> (Spotify Ön İzleme)</span>
-          </div>
-          <button id="stop-preview-btn" style="background:none;border:none;color:#fff;cursor:pointer;font-weight:700;font-size:0.75rem;">Durdur</button>
-        </div>
+        <a class="link-card" href="mailto:muaz.ersahin@icloud.com">
+          <span class="link-left">
+            <span class="link-icon">
+              <svg class="stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </span>
+            <span>
+              <span class="link-name">E-posta</span>
+              <span class="link-handle">muaz.ersahin@icloud.com</span>
+            </span>
+          </span>
+          <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+        </a>
       </div>
-
-      <!-- TAB 2: HAKKIMDA (Muaz Erşahin & E-posta) -->
-      <div class="tab-pane" id="pane-about">
-        <div class="about-box">
-          <div class="about-quote">"siz sevmeyin diye varım."</div>
-
-          <div class="about-divider"></div>
-
-          <div class="about-profile-info">
-            <div class="about-name-tag">
-              <span class="about-label">SANATÇI</span>
-              <div class="about-name-val">Muaz Erşahin</div>
-            </div>
-
-            <!-- Email Card with Copy & Mailto -->
-            <div class="about-contact-group">
-              <span class="about-label">RESMİ İLETİŞİM & MENAJERLİK</span>
-              <a class="about-email-card" href="mailto:muaz.ersahin@icloud.com" id="about-email-link" title="E-posta Gönder (muaz.ersahin@icloud.com)">
-                <div class="email-left">
-                  <div class="email-icon-box">
-                    <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                  </div>
-                  <div class="email-text-wrap">
-                    <span class="email-title">E-posta</span>
-                    <span class="email-address">muaz.ersahin@icloud.com</span>
-                  </div>
-                </div>
-                <div class="email-actions">
-                  <button class="email-copy-btn" id="email-copy-btn" type="button" aria-label="E-postayı Kopyala" title="E-postayı Kopyala">
-                    <svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                  </button>
-                </div>
-              </a>
-            </div>
-
-            <div class="about-author-sub">
-              <span class="status-live-dot"></span>
-              RREE • OFFICIAL ARTIST
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- TAB 3: BAĞLANTILAR & İLETİŞİM -->
-      <div class="tab-pane" id="pane-links">
-        <div class="links-grid">
-          <!-- Instagram -->
-          <a class="social-card instagram" href="https://www.instagram.com/muazrshn" target="_blank" rel="noopener">
-            <div class="left-group">
-              <div class="social-icon-box">
-                <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
-              </div>
-              <div>
-                <div>Instagram</div>
-                <span class="handle">@muazrshn</span>
-              </div>
-            </div>
-            <svg class="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-
-          <!-- TikTok -->
-          <a class="social-card tiktok" href="https://www.tiktok.com/@muaz.rshn" target="_blank" rel="noopener">
-            <div class="left-group">
-              <div class="social-icon-box">
-                <svg viewBox="0 0 24 24"><path d="M19.6 6.7a5.4 5.4 0 0 1-3.3-1.9A5.4 5.4 0 0 1 15 1.5h-3.4v13.3a2.9 2.9 0 1 1-2-2.8V8.5a6.3 6.3 0 1 0 5.4 6.3V8.4a8.7 8.7 0 0 0 4.9 1.5V6.5c-.1.1-.2.2-.3.2z"/></svg>
-              </div>
-              <div>
-                <div>TikTok</div>
-                <span class="handle">@muaz.rshn</span>
-              </div>
-            </div>
-            <svg class="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-
-          <!-- Spotify Profile Link -->
-          <a class="social-card" href="https://open.spotify.com/intl-tr/artist/56wWZVeceGZulKIh3dKBo8" target="_blank" rel="noopener">
-            <div class="left-group">
-              <div class="social-icon-box" style="color:var(--spotify)">
-                <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.52 17.34a.75.75 0 0 1-1.03.25c-2.82-1.72-6.36-2.11-10.54-1.16a.75.75 0 1 1-.33-1.46c4.57-1.05 8.5-.6 11.65 1.34.35.22.46.68.25 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.98-8.15-2.56-11.97-1.4a.94.94 0 1 1-.54-1.8c4.36-1.32 9.78-.68 13.49 1.6.44.27.58.85.31 1.29zm.13-3.4C15.24 8.4 8.85 8.2 5.16 9.32a1.12 1.12 0 1 1-.65-2.15c4.23-1.28 11.27-1.04 15.72 1.6a1.12 1.12 0 0 1-1.11 1.9z"/></svg>
-              </div>
-              <div>
-                <div>Spotify Profili</div>
-                <span class="handle">rree Official</span>
-              </div>
-            </div>
-            <svg class="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-
-          <!-- Email / İletişim -->
-          <a class="social-card booking-card" href="mailto:muaz.ersahin@icloud.com" title="E-posta Gönder (muaz.ersahin@icloud.com)">
-            <div class="left-group">
-              <div class="social-icon-box">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </div>
-              <div>
-                <div>E-posta & İletişim</div>
-                <span class="handle">muaz.ersahin@icloud.com</span>
-              </div>
-            </div>
-            <svg class="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-
-          <!-- Booking & Contact -->
-          <a class="social-card" href="https://www.instagram.com/muazrshn" target="_blank" rel="noopener">
-            <div class="left-group">
-              <div class="social-icon-box">
-                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              </div>
-              <div>
-                <div>Menajerlik & Konser</div>
-                <span class="handle">Doğrudan İletişim (@muazrshn)</span>
-              </div>
-            </div>
-            <svg class="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-
-          <!-- Share Card -->
-          <button class="social-card" id="share-btn" type="button" style="cursor:pointer; background:rgba(255,255,255,0.035); border-color:rgba(255,255,255,0.09);">
-            <div class="left-group">
-              <div class="social-icon-box">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-              </div>
-              <div>
-                <div>Sayfayı Paylaş</div>
-                <span class="handle">Bağlantıyı kopyala & paylaş</span>
-              </div>
-            </div>
-            <svg class="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </button>
-        </div>
-      </div>
-
-      <!-- Footer -->
-      <div class="site-footer">
-        <div class="official-seal">
-          <svg style="width:11px;height:11px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 1l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
-          OFFICIAL ARTIST PAGE
-        </div>
-        <span>© 2026 rree (Muaz Erşahin) • Tüm Hakları Saklıdır</span>
-      </div>
-    </section>
-  </div>
+    </div>
+  </section>
 </main>
 
-<!-- Toast Message -->
-<div id="toast">Bağlantı kopyalandı! 🔥</div>
+<footer class="site-footer">
+  <div class="wrap footer-inner glass">
+    <div>
+      <div class="footer-brand">rree<i>.</i></div>
+      <div class="footer-meta">
+        <span>Muaz Erşahin — Türk drill &amp; trap</span>
+        <span>© 2026 · Tüm hakları saklıdır</span>
+      </div>
+    </div>
+    <div class="footer-actions">
+      <button class="btn btn-ghost btn-small" type="button" data-share>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+        Sayfayı paylaş
+      </button>
+    </div>
+  </div>
 
+  <div class="wrap footer-credit">
+    <a href="https://egsudijital.com/" target="_blank" rel="noopener">
+      Made by <span>EGSU</span>
+    </a>
+  </div>
+</footer>
+
+<audio id="player" preload="none"></audio>
+<p class="sr-only" id="player-status" aria-live="polite"></p>
+
+<div class="player-dock glass" id="dock" role="region" aria-label="Ön izleme çalar">
+  <img class="dock-art" id="dock-art" alt="" width="300" height="300">
+  <div>
+    <span class="dock-title" id="dock-title">—</span>
+    <div class="dock-progress" id="dock-bar" aria-hidden="true"><span></span></div>
+  </div>
+  <button class="dock-btn" id="dock-toggle" type="button" aria-label="Duraklat">
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+  </button>
+  <button class="dock-btn dock-close" id="dock-close" type="button" aria-label="Çaları kapat">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/gsap.min.js" defer></script>
 <script>
-// State Configuration
-var S = {
-  scale: 0.88,
-  volume: 0.80,
-  muted: false,
-  previousVolume: 0.80,
-  count: 65,
-  color: '228,92,38',
-  colorLight: '255,175,80'
-};
+(function () {
+  'use strict';
 
-// Load saved scale and volume from localStorage
-try {
-  var savedScale = localStorage.getItem('rree_scale_val');
-  if (savedScale) S.scale = parseFloat(savedScale);
-  var savedVol = localStorage.getItem('rree_volume_val');
-  if (savedVol !== null) S.volume = parseFloat(savedVol);
-} catch(e){}
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Audio Player & Synthesizer Engine
-var previewAudio = document.getElementById('preview-audio');
-var audioToggleBtn = document.getElementById('audio-toggle-btn');
-var volumeSlider = document.getElementById('volume-slider');
-var volumeVal = document.getElementById('volume-val');
-var audioIcon = document.getElementById('audio-icon');
+  /* ---------- hero entrance ---------- */
+  function enterHero() {
+    var items = document.querySelectorAll('[data-enter]');
+    if (!items.length) return;
+    if (!window.gsap || reduce) {
+      Array.prototype.forEach.call(items, function (el) { el.style.opacity = 1; });
+      return;
+    }
 
-function updateVolumeUI() {
-  var volPercent = Math.round((S.muted ? 0 : S.volume) * 100);
-  volumeSlider.value = volPercent;
-  volumeVal.textContent = volPercent + '%';
-  previewAudio.volume = S.muted ? 0 : S.volume;
-
-  if (S.muted || S.volume === 0) {
-    audioIcon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';
-  } else if (S.volume < 0.5) {
-    audioIcon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>';
-  } else {
-    audioIcon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/>';
-  }
-}
-
-volumeSlider.addEventListener('input', function() {
-  var val = parseInt(this.value, 10) / 100;
-  S.volume = val;
-  S.muted = (val === 0);
-  updateVolumeUI();
-  try {
-    localStorage.setItem('rree_volume_val', String(S.volume));
-  } catch(e){}
-});
-
-audioToggleBtn.addEventListener('click', function() {
-  if (S.muted) {
-    S.muted = false;
-    S.volume = S.previousVolume || 0.8;
-  } else {
-    S.previousVolume = S.volume > 0 ? S.volume : 0.8;
-    S.muted = true;
-  }
-  updateVolumeUI();
-  showToast(S.muted ? 'Ses Kapatıldı 🔇' : 'Ses Açık 🔊');
-});
-
-// Initialize volume
-updateVolumeUI();
-
-// Scale / Zoom Controller (Sağ Alt Bar)
-var scaleSlider = document.getElementById('scale-slider');
-var scaleLabel = document.getElementById('scale-reset');
-var scaleDecBtn = document.getElementById('scale-dec');
-var scaleIncBtn = document.getElementById('scale-inc');
-var cardWrapper = document.getElementById('card-wrapper');
-var card = document.getElementById('card');
-
-function applyCardScale(val) {
-  S.scale = Math.max(0.65, Math.min(1.20, val));
-  var pct = Math.round(S.scale * 100);
-  scaleSlider.value = pct;
-  scaleLabel.textContent = pct + '%';
-  document.documentElement.style.setProperty('--card-scale', S.scale);
-  updateCardTransform();
-
-  try {
-    localStorage.setItem('rree_scale_val', S.scale.toFixed(2));
-  } catch(e){}
-}
-
-scaleSlider.addEventListener('input', function() {
-  applyCardScale(parseInt(this.value, 10) / 100);
-});
-scaleDecBtn.addEventListener('click', function() {
-  applyCardScale(S.scale - 0.05);
-});
-scaleIncBtn.addEventListener('click', function() {
-  applyCardScale(S.scale + 0.05);
-});
-scaleLabel.addEventListener('click', function() {
-  applyCardScale(0.88); // Default optimal fit
-  showToast('Ölçek Sıfırlandı (%88)');
-});
-
-// High-Performance Particle Engine (Sprite Blitting, Zero shadowBlur)
-(function(){
-  var c = document.getElementById('bg');
-  var x = c.getContext('2d', { alpha: true });
-  var w, h, p = [];
-  
-  // Pre-generate cached glowing particle sprite on an offscreen canvas
-  var sprite = document.createElement('canvas');
-  sprite.width = 32;
-  sprite.height = 32;
-  var sx = sprite.getContext('2d');
-  var g = sx.createRadialGradient(16, 16, 0, 16, 16, 16);
-  g.addColorStop(0, 'rgba(' + S.colorLight + ', 1)');
-  g.addColorStop(0.3, 'rgba(' + S.colorLight + ', 0.6)');
-  g.addColorStop(0.7, 'rgba(' + S.color + ', 0.15)');
-  g.addColorStop(1, 'rgba(' + S.color + ', 0)');
-  sx.fillStyle = g;
-  sx.fillRect(0, 0, 32, 32);
-
-  function mk() {
-    return {
-      x: Math.random() * w,
-      y: Math.random() * h,
-      size: Math.random() * 8 + 4,
-      v: Math.random() * 0.45 + 0.15,
-      wobble: Math.random() * 6.28,
-      wobbleSpeed: Math.random() * 0.02 + 0.008,
-      a: Math.random() * 0.6 + 0.25
-    };
-  }
-
-  function resize() {
-    w = c.width = innerWidth;
-    h = c.height = innerHeight;
-    p = [];
-    for (var i = 0; i < S.count; i++) p.push(mk());
-  }
-
-  function draw() {
-    x.clearRect(0, 0, w, h);
-    for (var i = 0; i < p.length; i++) {
-      var q = p[i];
-      q.y -= q.v;
-      q.wobble += q.wobbleSpeed;
-      var curX = q.x + Math.sin(q.wobble) * 1.6;
-      if (q.y < -16) {
-        q.y = h + 16;
-        q.x = Math.random() * w;
+    var dot = document.querySelector('.hero h1 i');
+    var tl = gsap.timeline({
+      defaults: { ease: 'power3.out' },
+      onComplete: function () {
+        Array.prototype.forEach.call(items, function (el) { el.removeAttribute('data-enter'); });
+        gsap.set(items, { clearProps: 'opacity,transform' });
       }
-      x.globalAlpha = q.a;
-      x.drawImage(sprite, curX - q.size / 2, q.y - q.size / 2, q.size, q.size);
-    }
-    x.globalAlpha = 1;
-    requestAnimationFrame(draw);
-  }
-
-  addEventListener('resize', resize, { passive: true });
-  resize();
-  draw();
-})();
-
-// Web Audio API Sub-Bass Click & Entrance
-var audioCtx = null;
-function getAudioCtx() {
-  if (!audioCtx) {
-    var AudioContext = window.AudioContext || window.webkitAudioContext;
-    if (AudioContext) audioCtx = new AudioContext();
-  }
-  if (audioCtx && audioCtx.state === 'suspended') {
-    audioCtx.resume();
-  }
-  return audioCtx;
-}
-
-function playSubBassIntro() {
-  if (S.muted) return;
-  try {
-    var ctx = getAudioCtx();
-    if (!ctx) return;
-    var now = ctx.currentTime;
-    var osc = ctx.createOscillator();
-    var gain = ctx.createGain();
-    var filter = ctx.createBiquadFilter();
-
-    osc.type = 'sine';
-    osc.frequency.setValueAtTime(130, now);
-    osc.frequency.exponentialRampToValueAtTime(34, now + 0.85);
-
-    filter.type = 'lowpass';
-    filter.frequency.setValueAtTime(350, now);
-    filter.frequency.exponentialRampToValueAtTime(65, now + 1.1);
-
-    var maxVol = 0.4 * S.volume;
-    gain.gain.setValueAtTime(0.001, now);
-    gain.gain.linearRampToValueAtTime(maxVol, now + 0.08);
-    gain.gain.exponentialRampToValueAtTime(0.001, now + 1.4);
-
-    osc.connect(filter);
-    filter.connect(gain);
-    gain.connect(ctx.destination);
-
-    osc.start(now);
-    osc.stop(now + 1.5);
-  } catch(e){}
-}
-
-function playTactileClick() {
-  if (S.muted) return;
-  try {
-    var ctx = getAudioCtx();
-    if (!ctx) return;
-    var now = ctx.currentTime;
-    var osc = ctx.createOscillator();
-    var gain = ctx.createGain();
-    osc.type = 'sine';
-    osc.frequency.setValueAtTime(1200, now);
-    osc.frequency.exponentialRampToValueAtTime(350, now + 0.02);
-    gain.gain.setValueAtTime(0.06 * S.volume, now);
-    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.025);
-    osc.connect(gain);
-    gain.connect(ctx.destination);
-    osc.start(now);
-    osc.stop(now + 0.03);
-  } catch(e){}
-}
-
-// Splash Screen Interaction
-var enterScreen = document.getElementById('enter-screen');
-function enterSite() {
-  playSubBassIntro();
-  enterScreen.classList.add('hide');
-  card.classList.add('in');
-  startTypewriter();
-  countUpViews();
-  applyCardScale(S.scale);
-}
-enterScreen.addEventListener('click', enterSite);
-enterScreen.addEventListener('keydown', function(e) {
-  if (e.key === 'Enter' || e.key === ' ') enterSite();
-});
-
-// Dynamic Typewriter Bio (Punchlines)
-function startTypewriter() {
-  var lines = [
-    "siz sevmeyin diye varım.",
-    "Seni bi' gecede hasım değil, karım yaparım",
-    "Fark etmiyo' abi, kral, baba, dayı",
-    "Farketmiyo baba beni korkutmuyor isim.",
-    "Valla bi abinin baldırında vardır illa izim.",
-    "Değil kula, ettim sade Allah'ıma secde"
-  ];
-  var el = document.getElementById('bio'), lIdx = 0, chIdx = 0, deleting = false;
-
-  function tick() {
-    var cur = lines[lIdx];
-    el.textContent = cur.slice(0, chIdx);
-
-    if (!deleting && chIdx < cur.length) {
-      chIdx++;
-      setTimeout(tick, 70);
-    } else if (!deleting) {
-      deleting = true;
-      setTimeout(tick, 2400);
-    } else if (chIdx > 0) {
-      chIdx--;
-      setTimeout(tick, 32);
-    } else {
-      deleting = false;
-      lIdx = (lIdx + 1) % lines.length;
-      setTimeout(tick, 300);
-    }
-  }
-  tick();
-}
-
-// Views Counter with Odometer Animation
-function countUpViews() {
-  var n = 0;
-  try {
-    n = parseInt(localStorage.getItem('rree_views_cnt') || '0', 10) || 0;
-  } catch(e){}
-  n += 1;
-  try {
-    localStorage.setItem('rree_views_cnt', String(n));
-  } catch(e){}
-
-  var target = n + 348250;
-  var current = target - 70;
-  var el = document.getElementById('count');
-  
-  var interval = setInterval(function() {
-    current += 3;
-    if (current >= target) {
-      current = target;
-      clearInterval(interval);
-    }
-    el.textContent = current.toLocaleString('tr-TR');
-  }, 22);
-}
-
-// Segmented Tab Switching
-var tabBtns = document.querySelectorAll('.tab-btn');
-var tabPanes = document.querySelectorAll('.tab-pane');
-
-tabBtns.forEach(function(btn) {
-  btn.addEventListener('click', function() {
-    playTactileClick();
-    var target = this.dataset.tab;
-    tabBtns.forEach(function(b){
-      b.classList.remove('active');
-      b.setAttribute('aria-selected', 'false');
     });
-    tabPanes.forEach(function(p){ p.classList.remove('active'); });
 
-    this.classList.add('active');
-    this.setAttribute('aria-selected', 'true');
-    var pane = document.getElementById('pane-' + target);
-    if (pane) pane.classList.add('active');
-  });
-});
+    tl.fromTo('.hero-label', { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: .6 })
+      .fromTo('.hero h1', { opacity: 0, y: 34 }, { opacity: 1, y: 0, duration: 1.05 }, '-=.35')
+      .fromTo('.hero-photo', { opacity: 0, y: 22, scale: .98 }, { opacity: 1, y: 0, scale: 1, duration: .9 }, '-=.8')
+      .fromTo('.hero-copy-block > *', { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .7, stagger: .08 }, '-=.6')
+      .fromTo('.spec > div', { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: .6, stagger: .06 }, '-=.45');
 
-// Avatar click cycles through tabs: Parçalar -> Hakkımda -> Bağlantılar -> Parçalar
-document.getElementById('avatar').addEventListener('click', function() {
-  playTactileClick();
-  var tabOrder = ['music', 'about', 'links'];
-  var activeBtn = document.querySelector('.tab-btn.active');
-  var currentTab = activeBtn ? activeBtn.dataset.tab : 'music';
-  var currentIndex = tabOrder.indexOf(currentTab);
-  var nextIndex = (currentIndex + 1) % tabOrder.length;
-  var nextTab = tabOrder[nextIndex];
-  var nextBtn = document.querySelector('.tab-btn[data-tab="' + nextTab + '"]');
-  if (nextBtn) nextBtn.click();
-});
-
-// Spotify Popular Track Audio Previews
-var currentPlayingTrackItem = null;
-var playbackBar = document.getElementById('playback-bar');
-var nowPlayingTitle = document.getElementById('now-playing-title');
-var stopPreviewBtn = document.getElementById('stop-preview-btn');
-
-function stopCurrentTrack() {
-  if (currentPlayingTrackItem) {
-    currentPlayingTrackItem.classList.remove('playing');
-    currentPlayingTrackItem = null;
+    if (dot) {
+      dot.style.opacity = 0;
+      tl.to(dot, { opacity: 1, duration: .2 }, .62)
+        .fromTo(dot, { scale: .2 }, { scale: 1, duration: .6, ease: 'back.out(2.4)' }, .62);
+    }
   }
-  previewAudio.pause();
-  previewAudio.currentTime = 0;
-  playbackBar.classList.remove('active');
-}
 
-document.querySelectorAll('.track-play-btn').forEach(function(btn) {
-  btn.addEventListener('click', function(e) {
-    e.stopPropagation();
-    playTactileClick();
-    var trackItem = this.closest('.track-item');
-    var previewUrl = trackItem.dataset.preview;
-    var title = trackItem.dataset.title;
-
-    if (currentPlayingTrackItem === trackItem && !previewAudio.paused) {
-      // Toggle pause
-      stopCurrentTrack();
-    } else {
-      // Switch or play track
-      if (currentPlayingTrackItem) {
-        currentPlayingTrackItem.classList.remove('playing');
-      }
-      currentPlayingTrackItem = trackItem;
-      trackItem.classList.add('playing');
-      
-      previewAudio.src = previewUrl;
-      previewAudio.volume = S.muted ? 0 : S.volume;
-      previewAudio.play().then(function() {
-        playbackBar.classList.add('active');
-        nowPlayingTitle.textContent = title;
-      }).catch(function(err){
-        console.warn('Playback error:', err);
+  /* ---------- scroll reveal ---------- */
+  function initReveal() {
+    var items = document.querySelectorAll('[data-reveal]');
+    if (!items.length) return;
+    if (!('IntersectionObserver' in window) || reduce) {
+      items.forEach(function (el) { el.classList.add('is-in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
       });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: .12 });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- spotify previews + glass dock ---------- */
+  var player = document.getElementById('player');
+  var status = document.getElementById('player-status');
+  var tracks = Array.prototype.slice.call(document.querySelectorAll('.track'));
+  var dock = document.getElementById('dock');
+  var dockArt = document.getElementById('dock-art');
+  var dockTitle = document.getElementById('dock-title');
+  var dockBar = document.querySelector('#dock-bar span');
+  var dockToggle = document.getElementById('dock-toggle');
+  var dockClose = document.getElementById('dock-close');
+  var currentRow = null;
+
+  function buttonOf(row) { return row.querySelector('.play-btn'); }
+  function barOf(row) { return row.querySelector('.track-progress span'); }
+
+  function reset(row) {
+    row.classList.remove('is-playing');
+    var btn = buttonOf(row);
+    btn.setAttribute('aria-label', row.dataset.title + ' — ön izlemeyi çal');
+    barOf(row).style.transform = 'scaleX(0)';
+  }
+
+  function openDock(row) {
+    var art = row.querySelector('.track-art');
+    if (art) dockArt.src = art.currentSrc || art.src;
+    dockTitle.textContent = row.dataset.title;
+    dock.classList.add('is-open');
+    dock.classList.remove('is-paused');
+    dockToggle.setAttribute('aria-label', 'Duraklat');
+  }
+
+  function closeDock() {
+    dock.classList.remove('is-open', 'is-paused');
+    dockBar.style.transform = 'scaleX(0)';
+  }
+
+  function stopAll() {
+    player.pause();
+    player.removeAttribute('src');
+    tracks.forEach(reset);
+    currentRow = null;
+    closeDock();
+  }
+
+  function playTrack(row) {
+    stopAll();
+    currentRow = row;
+    player.src = row.dataset.preview;
+    player.volume = .9;
+
+    var promise = player.play();
+    if (!promise || !promise.then) return;
+    promise.then(function () {
+      row.classList.add('is-playing');
+      buttonOf(row).setAttribute('aria-label', row.dataset.title + ' — duraklat');
+      status.textContent = row.dataset.title + ' çalıyor';
+      openDock(row);
+    }).catch(function () {
+      status.textContent = 'Ön izleme başlatılamadı';
+      toast('Ön izleme açılamadı');
+      closeDock();
+    });
+  }
+
+  tracks.forEach(function (row) {
+    buttonOf(row).addEventListener('click', function () {
+      if (row.classList.contains('is-playing')) {
+        player.pause();
+        reset(row);
+        status.textContent = row.dataset.title + ' duraklatıldı';
+        dock.classList.add('is-paused');
+        dockToggle.setAttribute('aria-label', 'Devam et');
+      } else {
+        playTrack(row);
+      }
+    });
+  });
+
+  dockToggle.addEventListener('click', function () {
+    if (!currentRow) return;
+    if (player.paused) {
+      player.play();
+      currentRow.classList.add('is-playing');
+      buttonOf(currentRow).setAttribute('aria-label', currentRow.dataset.title + ' — duraklat');
+      dock.classList.remove('is-paused');
+      dockToggle.setAttribute('aria-label', 'Duraklat');
+    } else {
+      player.pause();
+      reset(currentRow);
+      dock.classList.add('is-paused');
+      dockToggle.setAttribute('aria-label', 'Devam et');
     }
   });
-});
 
-previewAudio.addEventListener('ended', function() {
-  stopCurrentTrack();
-});
-stopPreviewBtn.addEventListener('click', function() {
-  stopCurrentTrack();
-});
+  dockClose.addEventListener('click', function () {
+    stopAll();
+    status.textContent = '';
+  });
 
-// Throttled & Smooth 3D Parallax Tilt with Scale
-var targetRotX = 0, targetRotY = 0, curRotX = 0, curRotY = 0;
-var targetMx = 50, targetMy = 20, curMx = 50, curMy = 20;
-var shine = document.getElementById('card-shine');
-var isTilting = false;
+  player.addEventListener('timeupdate', function () {
+    if (!currentRow || !player.duration) return;
+    var p = (player.currentTime / player.duration).toFixed(4);
+    barOf(currentRow).style.transform = 'scaleX(' + p + ')';
+    dockBar.style.transform = 'scaleX(' + p + ')';
+  });
 
-function updateCardTransform() {
-  if (!card.classList.contains('in')) return;
-  card.style.transform = 'scale(' + S.scale + ') perspective(1100px) rotateY(' + curRotY.toFixed(2) + 'deg) rotateX(' + curRotX.toFixed(2) + 'deg)';
-  shine.style.setProperty('--mx', curMx.toFixed(1) + '%');
-  shine.style.setProperty('--my', curMy.toFixed(1) + '%');
-}
+  player.addEventListener('ended', function () {
+    if (currentRow) reset(currentRow);
+    status.textContent = '';
+    currentRow = null;
+    closeDock();
+  });
 
-function tiltLoop() {
-  curRotX += (targetRotX - curRotX) * 0.12;
-  curRotY += (targetRotY - curRotY) * 0.12;
-  curMx += (targetMx - curMx) * 0.12;
-  curMy += (targetMy - curMy) * 0.12;
-
-  updateCardTransform();
-
-  if (Math.abs(targetRotX - curRotX) > 0.02 || Math.abs(targetRotY - curRotY) > 0.02) {
-    requestAnimationFrame(tiltLoop);
-  } else {
-    isTilting = false;
+  /* ---------- scroll progress ---------- */
+  var scrollBar = document.getElementById('scroll-bar');
+  var scrollQueued = false;
+  function updateProgress() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var y = window.pageYOffset || h.scrollTop || 0;
+    scrollBar.style.width = (max > 0 ? Math.min(1, y / max) * 100 : 0).toFixed(2) + '%';
+    scrollQueued = false;
   }
-}
-
-if (matchMedia('(hover:hover)').matches) {
-  addEventListener('mousemove', function(e) {
-    if (!card.classList.contains('in')) return;
-    var rect = card.getBoundingClientRect();
-    var cardX = rect.left + rect.width / 2;
-    var cardY = rect.top + rect.height / 2;
-    var dx = (e.clientX - cardX) / (innerWidth / 2);
-    var dy = (e.clientY - cardY) / (innerHeight / 2);
-
-    targetRotY = dx * 6.0;
-    targetRotX = -dy * 6.0;
-    targetMx = ((e.clientX - rect.left) / rect.width) * 100;
-    targetMy = ((e.clientY - rect.top) / rect.height) * 100;
-
-    if (!isTilting) {
-      isTilting = true;
-      requestAnimationFrame(tiltLoop);
-    }
+  window.addEventListener('scroll', function () {
+    if (!scrollQueued) { scrollQueued = true; requestAnimationFrame(updateProgress); }
   }, { passive: true });
+  updateProgress();
 
-  addEventListener('mouseleave', function() {
-    targetRotX = 0;
-    targetRotY = 0;
-    if (!isTilting) {
-      isTilting = true;
-      requestAnimationFrame(tiltLoop);
-    }
-  });
-}
-
-// Share Button Logic (Web Share API + Clipboard Fallback)
-document.getElementById('share-btn').addEventListener('click', function() {
-  playTactileClick();
-  var shareData = {
-    title: 'rree • Official Artist Page',
-    text: 'rree (Muaz) resmi sanatçı sayfası ve Spotify parçaları:',
-    url: window.location.href
-  };
-  if (navigator.share) {
-    navigator.share(shareData).catch(function(){});
-  } else {
-    navigator.clipboard.writeText(window.location.href).then(function() {
-      showToast('Bağlantı kopyalandı! 🔥');
-    }).catch(function() {
-      showToast('Bağlantı: ' + window.location.href);
+  /* ---------- glass sheen follows the pointer ---------- */
+  function initSheen() {
+    if (reduce || !window.matchMedia('(hover:hover)').matches) return;
+    Array.prototype.forEach.call(document.querySelectorAll('.glass,.link-card'), function (el) {
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+        el.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100).toFixed(1) + '%');
+      });
     });
   }
-});
 
-function showToast(msg) {
-  var t = document.getElementById('toast');
-  t.textContent = msg;
-  t.classList.add('show');
-  setTimeout(function() {
-    t.classList.remove('show');
-  }, 2200);
-}
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('is-visible'); }, 2200);
+  }
 
-// Email Copy Button Handler
-var emailCopyBtn = document.getElementById('email-copy-btn');
-if (emailCopyBtn) {
-  emailCopyBtn.addEventListener('click', function(e) {
-    e.preventDefault();
-    e.stopPropagation();
-    playTactileClick();
-    var email = 'muaz.ersahin@icloud.com';
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(email).then(function() {
-        showToast('E-posta kopyalandı! ✉️');
-      }).catch(function() {
-        showToast('E-posta: ' + email);
-      });
-    } else {
-      showToast('E-posta: ' + email);
+  /* ---------- copy buttons ---------- */
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyText(text, doneMsg) {
+    function fallback() {
+      toast(legacyCopy(text) ? doneMsg : text);
     }
-  });
-}
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        toast(doneMsg);
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  }
 
-// Initial Scale Setup
-applyCardScale(S.scale);
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      copyText(btn.getAttribute('data-copy'), btn.getAttribute('data-copied') || 'Kopyalandı');
+    });
+  });
+
+  /* ---------- share ---------- */
+  var shareBtn = document.querySelector('[data-share]');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function () {
+      var data = {
+        title: 'rree — Muaz Erşahin',
+        text: 'rree (Muaz Erşahin) — Türkçe drill ve trap.',
+        url: window.location.href
+      };
+      if (navigator.share) {
+        navigator.share(data).catch(function () {});
+        return;
+      }
+      copyText(window.location.href, 'Bağlantı kopyalandı');
+    });
+  }
+
+  /* ---------- boot ---------- */
+  document.addEventListener('DOMContentLoaded', function () {
+    enterHero();
+    initReveal();
+    initSheen();
+  });
+
+  /* if the DOM is already parsed (cached page), run now */
+  if (document.readyState !== 'loading') {
+    enterHero();
+    initReveal();
+    initSheen();
+  }
+})();
 </script>
 </body>
 </html>

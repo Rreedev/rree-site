@@ -17,7 +17,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0B0C'/%3E%3Ctext x='30' y='47' font-family='Arial Black,Arial,sans-serif' font-size='42' font-weight='900' text-anchor='middle' fill='%23FFFFFF'%3Er%3C/text%3E%3Ccircle cx='50' cy='44' r='5' fill='%23C6F432'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400..600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/rree.jpg" fetchpriority="high">
 <script>document.documentElement.classList.add('js');</script>
 <style>
 :root{
@@ -67,55 +68,31 @@ body::before{
 }
 
 /* ---------- glass background field ---------- */
-.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;contain:strict;box-shadow:inset 0 0 26vmax 4vmax rgba(11,11,12,.32)}
-.bg > span:not(.bokeh){position:absolute;display:block;border-radius:50%;will-change:transform}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;contain:strict}
+.bg > span:not(.bokeh){position:absolute;display:block;border-radius:50%}
 .bg .g1{
   width:58vmax;height:58vmax;left:-20vmax;top:-26vmax;
   background:radial-gradient(circle,rgba(198,244,50,.20) 0%,rgba(198,244,50,.05) 40%,transparent 62%);
-  animation:drift1 28s ease-in-out infinite alternate;
 }
 .bg .g2{
   width:52vmax;height:52vmax;right:-24vmax;top:-14vmax;
   background:radial-gradient(circle,rgba(255,255,255,.10) 0%,rgba(255,255,255,.025) 45%,transparent 66%);
-  animation:drift2 36s ease-in-out infinite alternate;
 }
 .bg .g3{
   width:76vmax;height:76vmax;left:12%;bottom:-52vmax;
   background:radial-gradient(circle,rgba(198,244,50,.16) 0%,rgba(198,244,50,.04) 46%,transparent 68%);
-  animation:drift3 44s ease-in-out infinite alternate;
 }
 .bg .g4{
   width:40vmax;height:40vmax;right:6%;bottom:-18vmax;
   background:radial-gradient(circle,rgba(255,255,255,.09) 0%,transparent 64%);
-  animation:drift2 50s ease-in-out infinite alternate-reverse;
 }
 /* refracted light beams across the pane */
 .bg .beam{
   width:130vmax;height:26vmax;border-radius:50%;
   background:radial-gradient(50% 50% at 50% 50%,rgba(255,255,255,.16) 0%,rgba(198,244,50,.10) 44%,transparent 72%);
-  animation:beamDrift 34s ease-in-out infinite alternate;
 }
 .bg .b1{left:-30vmax;top:12vh;transform:rotate(-18deg)}
 .bg .b2{right:-36vmax;bottom:6vh;transform:rotate(-14deg);background:radial-gradient(50% 50% at 50% 50%,rgba(255,255,255,.12) 0%,rgba(198,244,50,.07) 46%,transparent 74%)}
-@keyframes beamDrift{
-  0%{opacity:.7}
-  100%{opacity:1;translate:3vmax 2vmax}
-}
-/* the artist, seen through frosted glass */
-.bg-photo{
-  position:absolute;right:-16vmax;top:-16vmax;
-  width:76vmax;height:76vmax;
-  background:url("assets/rree.jpg") center 32% / cover no-repeat;
-  filter:blur(90px) grayscale(1) brightness(.85);
-  opacity:.36;
-  mix-blend-mode:screen;
-  transform:scale(1.08);
-  animation:photoBreath 46s ease-in-out infinite alternate;
-}
-@keyframes photoBreath{
-  0%{transform:scale(1.06) translate3d(0,0,0)}
-  100%{transform:scale(1.15) translate3d(-2vmax,2vmax,0)}
-}
 /* etched glass grid */
 .bg::before{
   content:"";position:absolute;inset:-12%;
@@ -127,42 +104,39 @@ body::before{
   mask-image:radial-gradient(ellipse 78% 58% at 50% 30%,#000 0%,transparent 68%);
   opacity:.30;
 }
-/* slow diagonal light sweeping across the pane */
+/* light band across the pane */
 .bg::after{
   content:"";position:absolute;inset:-40% -15%;
   background:linear-gradient(112deg,transparent 32%,rgba(255,255,255,.055) 45%,rgba(198,244,50,.06) 51%,transparent 62%);
-  mix-blend-mode:screen;
-  animation:sheen 30s ease-in-out infinite alternate;
 }
-@keyframes sheen{0%{transform:translate3d(-7%,-4%,0)}100%{transform:translate3d(7%,5%,0)}}
+/* vignette */
+.bg .vig{
+  position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 40%,transparent 42%,rgba(11,11,12,.55) 100%);
+}
 /* dust behind the glass */
 .bokeh{position:absolute;inset:0;overflow:hidden}
 .bokeh i{
   position:absolute;left:var(--x);bottom:-8%;display:block;
   width:var(--s);height:var(--s);border-radius:50%;
-  background:radial-gradient(circle,rgba(255,255,255,.65),rgba(255,255,255,0) 70%);
-  filter:blur(1.5px);opacity:0;
+  background:radial-gradient(circle,rgba(255,255,255,.7),rgba(255,255,255,0) 70%);
+  opacity:0;
   animation:rise var(--d) linear infinite;
   animation-delay:var(--dl);
 }
-.bokeh i:nth-child(3n+2){background:radial-gradient(circle,rgba(198,244,50,.7),rgba(198,244,50,0) 70%)}
+.bokeh i:nth-child(3n+2){background:radial-gradient(circle,rgba(198,244,50,.75),rgba(198,244,50,0) 70%)}
 @keyframes rise{
   0%{transform:translate3d(0,0,0);opacity:0}
   12%{opacity:.34}
   85%{opacity:.22}
   100%{transform:translate3d(34px,-120vh,0);opacity:0}
 }
-@keyframes drift1{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(14vmax,10vmax,0) scale(1.12)}}
-@keyframes drift2{0%{transform:translate3d(0,0,0) scale(1.05)}100%{transform:translate3d(-16vmax,9vmax,0) scale(.94)}}
-@keyframes drift3{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-12vmax,-12vmax,0) scale(1.08)}}
 
 /* ---------- real glass ---------- */
 .glass{
   position:relative;
   background:
     linear-gradient(158deg,rgba(255,255,255,.085) 0%,rgba(255,255,255,.022) 44%,rgba(198,244,50,.04) 100%);
-  -webkit-backdrop-filter:blur(22px) saturate(175%);
-  backdrop-filter:blur(22px) saturate(175%);
   border:1px solid rgba(255,255,255,.16);
   box-shadow:
     inset 0 1px 0 rgba(255,255,255,.30),
@@ -216,6 +190,11 @@ button{font:inherit;color:inherit}
 .nav{
   display:flex;align-items:center;justify-content:space-between;gap:20px;
   height:58px;padding:6px 6px 6px 22px;border-radius:999px;
+  background:
+    linear-gradient(158deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.03) 46%,rgba(198,244,50,.05) 100%),
+    rgba(11,11,12,.74);
+  -webkit-backdrop-filter:blur(14px) saturate(140%);
+  backdrop-filter:blur(14px) saturate(140%);
 }
 .brand{
   display:inline-flex;align-items:baseline;gap:2px;padding:10px 0;
@@ -253,10 +232,8 @@ button{font:inherit;color:inherit}
 .btn-primary:hover{background:#D2FF4E;transform:translateY(-1px);box-shadow:0 12px 26px rgba(198,244,50,.3),inset 0 1px 0 rgba(255,255,255,.5)}
 .btn-primary:active{transform:translateY(0) scale(.99)}
 .btn-ghost{
-  color:var(--fg);background:rgba(255,255,255,.06);
+  color:var(--fg);background:rgba(255,255,255,.08);
   border-color:rgba(255,255,255,.18);
-  -webkit-backdrop-filter:blur(12px) saturate(150%);
-  backdrop-filter:blur(12px) saturate(150%);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.2);
 }
 .btn-ghost:hover{border-color:var(--accent);color:var(--accent);background:rgba(255,255,255,.09)}
@@ -348,9 +325,7 @@ button{font:inherit;color:inherit}
   display:grid;grid-template-columns:2.4ch 64px minmax(0,1fr) auto auto;
   align-items:center;gap:clamp(12px,2.2vw,24px);
   padding:14px 18px;border:1px solid rgba(255,255,255,.13);border-radius:16px;
-  background:linear-gradient(158deg,rgba(255,255,255,.07) 0%,rgba(255,255,255,.018) 46%,rgba(198,244,50,.035) 100%);
-  -webkit-backdrop-filter:blur(16px) saturate(160%);
-  backdrop-filter:blur(16px) saturate(160%);
+  background:linear-gradient(158deg,rgba(255,255,255,.085) 0%,rgba(255,255,255,.025) 46%,rgba(198,244,50,.04) 100%);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.20),0 16px 34px rgba(0,0,0,.42);
   transition:border-color .25s,transform .25s var(--ease),box-shadow .25s;
 }
@@ -460,9 +435,7 @@ button{font:inherit;color:inherit}
   position:relative;overflow:hidden;
   display:flex;align-items:center;justify-content:space-between;gap:16px;
   padding:20px 22px;border:1px solid rgba(255,255,255,.15);border-radius:16px;
-  background:linear-gradient(158deg,rgba(255,255,255,.075) 0%,rgba(255,255,255,.018) 46%,rgba(198,244,50,.04) 100%);
-  -webkit-backdrop-filter:blur(18px) saturate(165%);
-  backdrop-filter:blur(18px) saturate(165%);
+  background:linear-gradient(158deg,rgba(255,255,255,.095) 0%,rgba(255,255,255,.028) 46%,rgba(198,244,50,.045) 100%);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 16px 34px rgba(0,0,0,.45);
   text-decoration:none;color:var(--fg);
   transition:border-color .25s,transform .25s var(--ease),box-shadow .25s;
@@ -528,6 +501,11 @@ button{font:inherit;color:inherit}
   z-index:70;width:min(540px,calc(100% - 32px));
   display:grid;grid-template-columns:44px minmax(0,1fr) 40px 40px;
   align-items:center;gap:12px;padding:10px 12px;border-radius:16px;
+  background:
+    linear-gradient(158deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.03) 46%,rgba(198,244,50,.05) 100%),
+    rgba(11,11,12,.78);
+  -webkit-backdrop-filter:blur(14px) saturate(140%);
+  backdrop-filter:blur(14px) saturate(140%);
   transform:translate(-50%,150%);opacity:0;visibility:hidden;pointer-events:none;
   transition:transform .55s var(--ease),opacity .35s,visibility 0s .55s;
 }
@@ -620,22 +598,16 @@ button{font:inherit;color:inherit}
 <body>
 <div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
 <div class="bg" aria-hidden="true">
-  <div class="bg-photo"></div>
   <span class="g1"></span><span class="g2"></span><span class="g3"></span><span class="g4"></span>
   <span class="beam b1"></span><span class="beam b2"></span>
+  <div class="vig"></div>
   <span class="bokeh">
-    <i style="--x:6%;--s:4px;--d:34s;--dl:-2s"></i>
-    <i style="--x:12%;--s:2px;--d:44s;--dl:-18s"></i>
-    <i style="--x:19%;--s:6px;--d:38s;--dl:-9s"></i>
-    <i style="--x:27%;--s:3px;--d:48s;--dl:-30s"></i>
-    <i style="--x:34%;--s:5px;--d:32s;--dl:-14s"></i>
-    <i style="--x:42%;--s:2px;--d:40s;--dl:-25s"></i>
-    <i style="--x:51%;--s:7px;--d:52s;--dl:-5s"></i>
-    <i style="--x:58%;--s:3px;--d:36s;--dl:-20s"></i>
-    <i style="--x:66%;--s:4px;--d:46s;--dl:-11s"></i>
-    <i style="--x:74%;--s:2px;--d:30s;--dl:-27s"></i>
-    <i style="--x:83%;--s:6px;--d:42s;--dl:-16s"></i>
-    <i style="--x:91%;--s:3px;--d:50s;--dl:-7s"></i>
+    <i style="--x:8%;--s:4px;--d:34s;--dl:-2s"></i>
+    <i style="--x:22%;--s:2px;--d:44s;--dl:-18s"></i>
+    <i style="--x:37%;--s:6px;--d:38s;--dl:-9s"></i>
+    <i style="--x:56%;--s:3px;--d:48s;--dl:-30s"></i>
+    <i style="--x:73%;--s:5px;--d:32s;--dl:-14s"></i>
+    <i style="--x:88%;--s:3px;--d:42s;--dl:-22s"></i>
   </span>
 </div>
 <a class="skip-link" href="#main">İçeriğe geç</a>
@@ -667,7 +639,7 @@ button{font:inherit;color:inherit}
         </div>
 
         <figure class="hero-photo" data-enter>
-          <img src="assets/rree.jpg" alt="rree — Muaz Erşahin, stüdyoda mikrofonla" width="542" height="640">
+          <img src="assets/rree.jpg" alt="rree — Muaz Erşahin, stüdyoda mikrofonla" width="542" height="640" fetchpriority="high" decoding="async">
         </figure>
       </div>
 
@@ -711,7 +683,7 @@ button{font:inherit;color:inherit}
       <ol class="tracks" data-reveal>
         <li class="track" data-preview="https://p.scdn.co/mp3-preview/15e9500347a37e10c10d650fd164bb09f216e464" data-title="Sonkez">
           <span class="track-idx" aria-hidden="true">01</span>
-          <img class="track-art" src="assets/art-sonkez.jpg" alt="Sonkez tekli kapağı" width="300" height="300" loading="lazy">
+          <img class="track-art" src="assets/art-sonkez.jpg" alt="Sonkez tekli kapağı" width="300" height="300" loading="lazy" decoding="async">
           <div>
             <h3 class="track-title">Sonkez</h3>
             <p class="track-meta">Single · 2:35</p>
@@ -728,7 +700,7 @@ button{font:inherit;color:inherit}
 
         <li class="track" data-preview="https://p.scdn.co/mp3-preview/c5d2f0bc21a04ebef29d79679ae0a2cddb117ba9" data-title="majesté">
           <span class="track-idx" aria-hidden="true">02</span>
-          <img class="track-art" src="assets/art-majeste.jpg" alt="majesté tekli kapağı" width="300" height="300" loading="lazy">
+          <img class="track-art" src="assets/art-majeste.jpg" alt="majesté tekli kapağı" width="300" height="300" loading="lazy" decoding="async">
           <div>
             <h3 class="track-title">majesté</h3>
             <p class="track-meta">Single · 2:41</p>
@@ -1094,18 +1066,6 @@ button{font:inherit;color:inherit}
   }, { passive: true });
   updateProgress();
 
-  /* ---------- glass sheen follows the pointer ---------- */
-  function initSheen() {
-    if (reduce || !window.matchMedia('(hover:hover)').matches) return;
-    Array.prototype.forEach.call(document.querySelectorAll('.glass,.link-card'), function (el) {
-      el.addEventListener('pointermove', function (e) {
-        var r = el.getBoundingClientRect();
-        el.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100).toFixed(1) + '%');
-        el.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100).toFixed(1) + '%');
-      });
-    });
-  }
-
   /* ---------- toast ---------- */
   var toastEl = document.getElementById('toast');
   var toastTimer;
@@ -1171,14 +1131,12 @@ button{font:inherit;color:inherit}
   document.addEventListener('DOMContentLoaded', function () {
     enterHero();
     initReveal();
-    initSheen();
   });
 
   /* if the DOM is already parsed (cached page), run now */
   if (document.readyState !== 'loading') {
     enterHero();
     initReveal();
-    initSheen();
   }
 })();
 </script>

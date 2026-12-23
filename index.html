@@ -17,10 +17,78 @@
     <meta property="og:image:alt" content="Kutusunda Little Muaz figürü" />
     <meta name="twitter:card" content="summary_large_image" />
     <title>Little Muaz — RREE</title>
-    <script type="module" crossorigin src="./assets/index-BXcb5V5c.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BCsFMzBg.css">
+    <style>
+      #intro {
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 30px;
+        color: #a4e7ff;
+        font: 700 12px 'Manrope Variable', sans-serif;
+        letter-spacing: 0.24em;
+        background: radial-gradient(circle at 50% 45%, #1d3f63, #0c2039 45%, #061120);
+        transition: opacity 0.5s, scale 0.5s;
+        --done: 0.3;
+      }
+      #intro.leave {
+        opacity: 0;
+        scale: 1.06;
+        pointer-events: none;
+      }
+      #intro b {
+        display: block;
+        width: auto;
+        height: auto;
+        padding: 0 0.22em;
+        border: 0;
+        border-radius: 0.36em;
+        font: 400 clamp(56px, 13vw, 92px) / 1.25 'Archivo Black', 'Arial Black', sans-serif;
+        letter-spacing: -0.07em;
+        color: #07172c;
+        background: linear-gradient(118deg, #a7dcff, #e1faff 32%, #99e0ff 64%, #6faefa);
+        box-shadow: 0 14px 40px #010813aa;
+        rotate: -4deg;
+        animation: nudge 1.6s ease-in-out infinite;
+      }
+      #intro i {
+        position: relative;
+        width: 210px;
+        height: 46px;
+        overflow: hidden;
+        --bars: repeating-linear-gradient(90deg, #000 0 4%, #0000 4% 6%, #000 6% 7%, #0000 7% 10%, #000 10% 12%, #0000 12% 13%);
+        -webkit-mask: var(--bars);
+        mask: var(--bars);
+        background: #a4e7ff2e;
+      }
+      #intro i::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: #d9f6ff;
+        transform-origin: left;
+        transform: scaleX(var(--done));
+        transition: transform 0.35s ease-out;
+        animation: begin 0.8s ease-out;
+      }
+      @keyframes begin {
+        from { transform: scaleX(0); }
+      }
+      @keyframes nudge {
+        50% { rotate: 3deg; translate: 0 -6px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #intro b { animation: none; }
+      }
+    </style>
+    <noscript><style>#intro { display: none; }</style></noscript>
+    <script type="module" crossorigin src="./assets/index-nutx3uK9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BT_LaOW7.css">
   </head>
   <body style="margin: 0">
+    <div id="intro" role="status"><b>RREE!</b><i></i>KUTU AÇILIYOR</div>
     <div id="root"></div>
     <noscript>
       <p>
